@@ -1,0 +1,28 @@
+---
+title: "Welcome"
+lightbox: true
+listing:
+  - id: library
+    contents: library/*_final.qmd
+    type: grid
+    fields: [image, title, description]
+  - id: lounge
+    contents: lounge/*_final.qmd
+    type: grid
+    fields: [image, title, description]
+---
+
+Welcome to Café Alpha! This is a personal site for me to make some cool lists. In the [Library](#sec-lib) you can find my favorite books, albums, films, and more. Feel free to browse the various sections and discover some new favorites! (To do: non-fiction, paintings... podcasts? food?)
+
+
+## Library {#sec-lib}
+
+:::{#library}
+:::
+
+<!-- In the [Lounge](#sec-lounge) you can find some brilliant free playlists for your utmost listening pleasure, curated by the one and only (me). 
+
+## Lounge {#sec-lounge}
+
+:::{#lounge}
+::: -->

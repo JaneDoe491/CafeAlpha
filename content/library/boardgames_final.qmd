@@ -1,0 +1,178 @@
+---
+title: "Top 20 Board Games"
+format: html
+toc: false
+echo: false
+daft: false
+image: "../img/boardgamecover_spiritisland.jpg"
+---
+
+Completion: 85%
+
+::: {.callout-note title="Tip"}
+- Click on a <span class="badge bg-primary rounded-pill text-white">Genre Tag</span> to filter the list
+- Click on a  <span class="badge bg-success rounded-pill text-white">Selected Tag</span> to deactive the filter
+:::
+
+<div class="d-flex flex-row gap-2">
+<div class="dropdown">
+<button class="btn btn-primary dropdown-toggle text-white" type="button"
+        data-bs-toggle="dropdown" aria-expanded="false">
+    Sort
+</button>
+<ul class="dropdown-menu">
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('rank','desc'); return false;">
+        Rank (descending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('rank','asc'); return false;">
+        Rank (ascending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('year','desc'); return false;">
+        Year (descending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('year','asc'); return false;">
+        Year (ascending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('country','asc',false); return false;">
+        Country
+    </a>
+    </li>
+</ul>
+</div>
+</div>
+
+<div class="albums">## 17. Harmonies{.album .competitive .pattern_building .open_drafting .nature .animals .ecology data-country="nan" data-year="2024" data-rank="17"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_harmonies.png)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2024<br><strong>Complexity:</strong> Medium Light<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="competitive" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'competitive')">Competitive</button><button id="pattern_building" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'pattern_building')">Pattern Building</button><button id="open_drafting" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'open_drafting')">Open Drafting</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="nature" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'nature')">Nature</button><button id="animals" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'animals')">Animals</button><button id="ecology" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'ecology')">Ecology</button></div></div></p></div></div></div>
+## 16. Codenames{.album .party_game .word_game .deduction .team-based data-country="nan" data-year="2015" data-rank="16"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_codenames.jpg)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2015<br><strong>Complexity:</strong> Light<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="party_game" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'party_game')">Party Game</button><button id="word_game" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'word_game')">Word Game</button><button id="deduction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'deduction')">Deduction</button><button id="team-based" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'team-based')">Team-Based</button></div></div></p></div></div></div>
+## 15. Dorfromantik{.album .cooperative .tile_placement .contracts .pastoral data-country="nan" data-year="2022" data-rank="15"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_dorfromantik.jpg)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2022<br><strong>Complexity:</strong> Light<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="cooperative" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'cooperative')">Cooperative</button><button id="tile_placement" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'tile_placement')">Tile Placement</button><button id="contracts" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'contracts')">Contracts</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="pastoral" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'pastoral')">Pastoral</button></div></div></p></div></div></div>
+## 14. The Lord of the Rings: Fate of the Fellowship{.album .cooperative .dice_rolling .hand_management .variable_player_powers .high_fantasy .adventure .war data-country="nan" data-year="2025" data-rank="14"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_lotr.png)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2025<br><strong>Complexity:</strong> Medium Heavy<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="cooperative" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'cooperative')">Cooperative</button><button id="dice_rolling" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'dice_rolling')">Dice Rolling</button><button id="hand_management" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'hand_management')">Hand Management</button><button id="variable_player_powers" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'variable_player_powers')">Variable Player Powers</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="high_fantasy" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'high_fantasy')">High Fantasy</button><button id="adventure" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'adventure')">Adventure</button><button id="war" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'war')">War</button></div></div></p></div></div></div>
+## 13. Lost Ruins of Arnak{.album .competitive .worker_placement .hand_management .open_drafting .deck_building .archaeology .adventure .fantasy data-country="nan" data-year="2020" data-rank="13"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_arnak.jpg)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2020<br><strong>Complexity:</strong> Medium<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="competitive" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'competitive')">Competitive</button><button id="worker_placement" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'worker_placement')">Worker Placement</button><button id="hand_management" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'hand_management')">Hand Management</button><button id="open_drafting" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'open_drafting')">Open Drafting</button><button id="deck_building" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'deck_building')">Deck Building</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="archaeology" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'archaeology')">Archaeology</button><button id="adventure" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'adventure')">Adventure</button><button id="fantasy" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'fantasy')">Fantasy</button></div></div></p></div></div></div>
+## 12. Endeavor: Deep Sea{.album .competitive .cooperative .strategy .scenario .worker_placement .open_drafting .modular_board .nature .animals .science .oceanography .ecology data-country="nan" data-year="2024" data-rank="12"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_endeavor.webp)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2024<br><strong>Complexity:</strong> Medium<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="competitive" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'competitive')">Competitive</button><button id="cooperative" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'cooperative')">Cooperative</button><button id="strategy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'strategy')">Strategy</button><button id="scenario" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'scenario')">Scenario</button><button id="worker_placement" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'worker_placement')">Worker Placement</button><button id="open_drafting" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'open_drafting')">Open Drafting</button><button id="modular_board" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'modular_board')">Modular Board</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="nature" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'nature')">Nature</button><button id="animals" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'animals')">Animals</button><button id="science" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'science')">Science</button><button id="oceanography" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'oceanography')">Oceanography</button><button id="ecology" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'ecology')">Ecology</button></div></div></p></div></div></div>
+## 11. Koi{.album .competitive .tile_placement .open_drafting .contracts .zen .animals .gardening data-country="nan" data-year="2025" data-rank="11"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_koi.png)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2025<br><strong>Complexity:</strong> Medium Light<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="competitive" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'competitive')">Competitive</button><button id="tile_placement" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'tile_placement')">Tile Placement</button><button id="open_drafting" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'open_drafting')">Open Drafting</button><button id="contracts" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'contracts')">Contracts</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="zen" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'zen')">Zen</button><button id="animals" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'animals')">Animals</button><button id="gardening" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'gardening')">Gardening</button></div></div></p></div></div></div>
+## 10. Sleeping Gods{.album .cooperative .campaign_game .narrative_choice .hand_management .fantasy .adventure .exploration .nautical data-country="nan" data-year="2021" data-rank="10"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_sleepinggods.png)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2021<br><strong>Complexity:</strong> Medium<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="cooperative" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'cooperative')">Cooperative</button><button id="campaign_game" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'campaign_game')">Campaign Game</button><button id="narrative_choice" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'narrative_choice')">Narrative Choice</button><button id="hand_management" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'hand_management')">Hand Management</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="fantasy" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'fantasy')">Fantasy</button><button id="adventure" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'adventure')">Adventure</button><button id="exploration" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'exploration')">Exploration</button><button id="nautical" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'nautical')">Nautical</button></div></div></p></div></div></div>
+## 9. Ark Nova{.album .competitive .strategy .hand_management .open_drafting .tile_placement .animals .ecology .science data-country="nan" data-year="2021" data-rank="9"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_arknova.jpg)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2021<br><strong>Complexity:</strong> Medium Heavy<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="competitive" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'competitive')">Competitive</button><button id="strategy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'strategy')">Strategy</button><button id="hand_management" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'hand_management')">Hand Management</button><button id="open_drafting" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'open_drafting')">Open Drafting</button><button id="tile_placement" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'tile_placement')">Tile Placement</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="animals" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'animals')">Animals</button><button id="ecology" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'ecology')">Ecology</button><button id="science" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'science')">Science</button></div></div></p></div></div></div>
+## 8. Final Girl{.album .solo .card_game .hand_management .dice_rolling .variable_player_powers .horror .slasher .space_horror data-country="nan" data-year="2021" data-rank="8"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_finalgirl.jpg)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2021<br><strong>Complexity:</strong> Medium<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="solo" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'solo')">Solo</button><button id="card_game" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'card_game')">Card Game</button><button id="hand_management" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'hand_management')">Hand Management</button><button id="dice_rolling" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'dice_rolling')">Dice Rolling</button><button id="variable_player_powers" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'variable_player_powers')">Variable Player Powers</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="horror" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'horror')">Horror</button><button id="slasher" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'slasher')">Slasher</button><button id="space_horror" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'space_horror')">Space Horror</button></div></div></p></div></div></div>
+## 7. Jisogi{.album .competitive .worker_placement .market .anime .business data-country="nan" data-year="2025" data-rank="7"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_jisogi.jpg)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2025<br><strong>Complexity:</strong> Medium<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="competitive" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'competitive')">Competitive</button><button id="worker_placement" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'worker_placement')">Worker Placement</button><button id="market" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'market')">Market</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="anime" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'anime')">Anime</button><button id="business" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'business')">Business</button></div></div></p></div></div></div>
+## 6. The Old King’s Crown{.album .competitive .hand_management .betting_and_bluffing .fantasy .medieval data-country="nan" data-year="2025" data-rank="6"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_oldking.webp)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2025<br><strong>Complexity:</strong> Medium Heavy<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="competitive" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'competitive')">Competitive</button><button id="hand_management" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'hand_management')">Hand Management</button><button id="betting_and_bluffing" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'betting_and_bluffing')">Betting and Bluffing</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="fantasy" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'fantasy')">Fantasy</button><button id="medieval" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'medieval')">Medieval</button></div></div></p></div></div></div>
+## 5. SETI: Search for Extraterrestrial Intelligence{.album .competitive .strategy .area_influence .multi-use_cards .space_exploration .extraterrestrials .science_fiction .science .technology data-country="nan" data-year="2024" data-rank="5"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_seti.jpg)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2024<br><strong>Complexity:</strong> Medium Heavy<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="competitive" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'competitive')">Competitive</button><button id="strategy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'strategy')">Strategy</button><button id="area_influence" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'area_influence')">Area Influence</button><button id="multi-use_cards" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'multi-use_cards')">Multi-Use Cards</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="space_exploration" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'space_exploration')">Space Exploration</button><button id="extraterrestrials" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'extraterrestrials')">Extraterrestrials</button><button id="science_fiction" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="science" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'science')">Science</button><button id="technology" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'technology')">Technology</button></div></div></p></div></div></div>
+## 4. Dune: Imperium – Uprising{.album .competitive .strategy .worker_placement .multi-use_cards .deckbuilding .variable_player_powers .contacts .science_fiction .war .politics data-country="nan" data-year="2023" data-rank="4"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_dune_uprising.jpg)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2023<br><strong>Complexity:</strong> Medium Heavy<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="competitive" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'competitive')">Competitive</button><button id="strategy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'strategy')">Strategy</button><button id="worker_placement" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'worker_placement')">Worker Placement</button><button id="multi-use_cards" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'multi-use_cards')">Multi-Use Cards</button><button id="deckbuilding" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'deckbuilding')">Deckbuilding</button><button id="variable_player_powers" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'variable_player_powers')">Variable Player Powers</button><button id="contacts" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'contacts')">Contacts</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="war" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'war')">War</button><button id="politics" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'politics')">Politics</button></div></div></p></div></div></div>
+## 3. Daybreak{.album .cooperative .strategy .hand_management .card_layering .climate_change .ecology .science .politics .technology data-country="nan" data-year="2023" data-rank="3"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_daybreak.png)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2023<br><strong>Complexity:</strong> Medium<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="cooperative" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'cooperative')">Cooperative</button><button id="strategy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'strategy')">Strategy</button><button id="hand_management" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'hand_management')">Hand Management</button><button id="card_layering" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'card_layering')">Card Layering</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="climate_change" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'climate_change')">Climate Change</button><button id="ecology" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'ecology')">Ecology</button><button id="science" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'science')">Science</button><button id="politics" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'politics')">Politics</button><button id="technology" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'technology')">Technology</button></div></div></p></div></div></div>
+## 2. Nemesis{.album .semi-cooperative .scenario .dice_rolling .hand_management .hidden_roles .modular_board .variable_player_powers .science_fiction .horror .space_horror .extraterrestrials .cyberpunk data-country="nan" data-year="2018" data-rank="2"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_nemesis.png)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2018<br><strong>Complexity:</strong> Medium Heavy<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="semi-cooperative" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'semi-cooperative')">Semi-Cooperative</button><button id="scenario" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'scenario')">Scenario</button><button id="dice_rolling" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'dice_rolling')">Dice Rolling</button><button id="hand_management" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'hand_management')">Hand Management</button><button id="hidden_roles" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'hidden_roles')">Hidden Roles</button><button id="modular_board" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'modular_board')">Modular Board</button><button id="variable_player_powers" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'variable_player_powers')">Variable Player Powers</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="horror" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'horror')">Horror</button><button id="space_horror" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'space_horror')">Space Horror</button><button id="extraterrestrials" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'extraterrestrials')">Extraterrestrials</button><button id="cyberpunk" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'cyberpunk')">Cyberpunk</button></div></div></p></div></div></div>
+## 1. Spirit Island{.album .cooperative .strategy .area_influence .deckbuilding .hand_management .variable_player_powers .anticolonialism .mythology .ecology .war data-country="nan" data-year="2017" data-rank="1"}
+<div class="album-container"><div class="album-image">![](../img/boardgamecover_spiritisland.jpg)</div><div class="album-info"><div><p class="mb-0"><strong>Year:</strong> 2017<br><strong>Complexity:</strong> Heavy<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="cooperative" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'cooperative')">Cooperative</button><button id="strategy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'strategy')">Strategy</button><button id="area_influence" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'area_influence')">Area Influence</button><button id="deckbuilding" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'deckbuilding')">Deckbuilding</button><button id="hand_management" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'hand_management')">Hand Management</button><button id="variable_player_powers" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'variable_player_powers')">Variable Player Powers</button></div><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="anticolonialism" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'anticolonialism')">Anticolonialism</button><button id="mythology" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'mythology')">Mythology</button><button id="ecology" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'ecology')">Ecology</button><button id="war" class="badge tag bg-info rounded-pill border-0 text-white" onclick="toggleTag(this, 'war')">War</button></div></div></p></div></div></div>
+</div>
+
+<br>
+
+<script>
+
+function sortSections(by = "year", direction = "desc", numeric = true) {
+  const container = document.querySelector(".albums");
+  const sections = Array.from(container.querySelectorAll("section"));
+  sections.sort((a, b) => {
+    let aVal = a.dataset[by];
+    let bVal = b.dataset[by];
+
+    if (numeric) {
+      aVal = Number(aVal);
+      bVal = Number(bVal);
+      return direction === "desc" ? bVal - aVal : aVal - bVal;
+    } else {
+      return direction === "desc"
+        ? bVal.localeCompare(aVal)
+        : aVal.localeCompare(bVal);
+    }
+  });
+
+  sections.forEach(section => container.appendChild(section));
+}
+
+//// TAG/TIER FILTERS ////
+
+let tagFilterActive = false;
+let selectedTag = "";
+
+function updateAlbumVisibility() {
+    const container = document.querySelector(".albums");
+    const sections = Array.from(container.querySelectorAll("section"));
+    sections.forEach(album => {
+        let visible = true;
+        
+        if (tagFilterActive && !album.classList.contains(selectedTag)) {
+            visible = false;
+        }
+        
+        album.style.display = visible ? "" : "none";
+    });
+}
+
+function toggleTag(button, tagname) {
+    const activateFilter = selectedTag != tagname;
+
+    if (activateFilter) {
+        // Activate filter
+        //filterTags(false, tagname); // reset
+        filterTags(true, tagname);
+        selectedTag = tagname;
+    } else {
+        // Deactivate filter
+        filterTags(false, tagname);
+        selectedTag = "";
+    }
+}
+
+function filterTags(activate, tagname) {
+
+    const container = document.querySelector(".albums");
+    const buttons = Array.from(container.querySelectorAll("button"));
+
+    tagFilterActive = activate;
+    selectedTag = activate ? tagname : null;
+    updateAlbumVisibility();
+
+    buttons.forEach(button => {
+      if (activate) {
+          if (button.id !== tagname) {
+                button.classList.remove("bg-success");
+                button.classList.add("bg-warning");
+          } else {
+                button.classList.remove("bg-warning");
+                button.classList.add("bg-success");
+          }
+      } else {
+        button.classList.remove("bg-warning");
+        button.classList.remove("bg-success");
+        button.classList.add(button.classList.contains("tag") ? "bg-info" : "bg-primary");
+      }
+    });
+}
+</script>

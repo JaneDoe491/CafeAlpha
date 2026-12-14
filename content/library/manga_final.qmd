@@ -1,0 +1,174 @@
+---
+title: "Top 30 Manga"
+format: html
+toc: false
+echo: false
+daft: false
+#image: "../img/listings_cover_books.jpg"
+---
+
+Completion: 50%
+
+::: {.callout-note title="Tip"}
+- Click on a <span class="badge bg-primary rounded-pill text-white">Genre Tag</span> to filter the list
+- Click on a  <span class="badge bg-success rounded-pill text-white">Selected Tag</span> to deactive the filter
+:::
+
+<div class="d-flex flex-row gap-2">
+<div class="dropdown">
+<button class="btn btn-primary dropdown-toggle text-white" type="button"
+        data-bs-toggle="dropdown" aria-expanded="false">
+    Sort
+</button>
+<ul class="dropdown-menu">
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('rank','desc'); return false;">
+        Rank (descending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('rank','asc'); return false;">
+        Rank (ascending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('year','desc'); return false;">
+        Year (descending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('year','asc'); return false;">
+        Year (ascending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('country','asc',false); return false;">
+        Country
+    </a>
+    </li>
+</ul>
+</div>
+</div>
+
+<div class="albums">## 15. Look Back{.album .drama .slice_of_life data-country="Japan" data-year="2021" data-rank="15"}
+<div class="album-container"><div class="album-image">![](../img/manga_lookback.jpeg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (2021–2021)<br><strong>Author:</strong> Tatsuki Fujimoto<br><strong>Chapters:</strong> 1<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="drama" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'drama')">Drama</button><button id="slice_of_life" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'slice_of_life')">Slice of Life</button></div></div></p></div></div></div>
+## 14. Planetes{.album .science_fiction .hard_science_fiction data-country="Japan" data-year="1999" data-rank="14"}
+<div class="album-container"><div class="album-image">![](../img/manga_planetes.jpg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (1999–2004)<br><strong>Author:</strong> Makoto Yukimura<br><strong>Chapters:</strong> 26<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="hard_science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'hard_science_fiction')">Hard Science Fiction</button></div></div></p></div></div></div>
+## 13. Boys Run the Riot{.album .drama .school .slice_of_life .lgbtq .fashion data-country="Japan" data-year="2020" data-rank="13"}
+<div class="album-container"><div class="album-image">![](../img/manga_boys_riot.jpeg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (2020–2020)<br><strong>Author:</strong> Keito Gaku<br><strong>Chapters:</strong> 38<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="drama" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'drama')">Drama</button><button id="school" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'school')">School</button><button id="slice_of_life" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'slice_of_life')">Slice of Life</button><button id="lgbtq" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'lgbtq')">LGBTQ</button><button id="fashion" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'fashion')">Fashion</button></div></div></p></div></div></div>
+## 12. Oyasumi Punpun{.album .psychological_drama .coming_of_age data-country="Japan" data-year="2007" data-rank="12"}
+<div class="album-container"><div class="album-image">![](../img/manga_oyasumi.jpeg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (2007–2013)<br><strong>Author:</strong> Inio Asano<br><strong>Chapters:</strong> 147<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="psychological_drama" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'psychological_drama')">Psychological Drama</button><button id="coming_of_age" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'coming_of_age')">Coming of Age</button></div></div></p></div></div></div>
+## 11. Amanchu!{.album .iyashikei .slice_of_life .comedy .school data-country="Japan" data-year="2008" data-rank="11"}
+<div class="album-container"><div class="album-image">![](../img/manga_amanchu.jpeg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (2008–2021)<br><strong>Author:</strong> Kozue Amano<br><strong>Chapters:</strong> 102<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="iyashikei" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'iyashikei')">Iyashikei</button><button id="slice_of_life" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'slice_of_life')">Slice of Life</button><button id="comedy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'comedy')">Comedy</button><button id="school" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'school')">School</button></div></div></p></div></div></div>
+## 10. Girls’ Last Tour{.album .post-apocalyptic .road_trip .adventure .slice_of_life data-country="Japan" data-year="2014" data-rank="10"}
+<div class="album-container"><div class="album-image">![](../img/manga_girlslasttour.jpeg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (2014–2018)<br><strong>Author:</strong> Tsukumizu<br><strong>Chapters:</strong> 47<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="post-apocalyptic" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'post-apocalyptic')">Post-apocalyptic</button><button id="road_trip" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'road_trip')">Road Trip</button><button id="adventure" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'adventure')">Adventure</button><button id="slice_of_life" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'slice_of_life')">Slice of Life</button></div></div></p></div></div></div>
+## 9. Dorohedoro{.album .dark_fantasy .action .adventure .comedy .horror .mystery .dystopian data-country="Japan" data-year="2000" data-rank="9"}
+<div class="album-container"><div class="album-image">![](../img/manga_dorohedoro.jpg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (2000–2018)<br><strong>Author:</strong> Q Hayashida<br><strong>Chapters:</strong> 161<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="dark_fantasy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'dark_fantasy')">Dark Fantasy</button><button id="action" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'action')">Action</button><button id="adventure" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'adventure')">Adventure</button><button id="comedy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'comedy')">Comedy</button><button id="horror" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'horror')">Horror</button><button id="mystery" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'mystery')">Mystery</button><button id="dystopian" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'dystopian')">Dystopian</button></div></div></p></div></div></div>
+## 8. Neon Genesis Evangelion{.album .mecha .science_fiction .action .psychological_drama .mystery data-country="Japan" data-year="1994" data-rank="8"}
+<div class="album-container"><div class="album-image">![](../img/manga_eva.jpeg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (1994–2013)<br><strong>Author:</strong> Yoshiyuki Sadamoto<br><strong>Chapters:</strong> 97<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="mecha" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'mecha')">Mecha</button><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="action" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'action')">Action</button><button id="psychological_drama" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'psychological_drama')">Psychological Drama</button><button id="mystery" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'mystery')">Mystery</button></div></div></p></div></div></div>
+## 7. Yokohama Shopping Log{.album .iyashikei .post-apocalyptic .slice_of_life .science_fiction data-country="Japan" data-year="1994" data-rank="7"}
+<div class="album-container"><div class="album-image">![](../img/manga_ykk.jpeg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (1994–2006)<br><strong>Author:</strong> Hitoshi Ashinano<br><strong>Chapters:</strong> 144<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="iyashikei" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'iyashikei')">Iyashikei</button><button id="post-apocalyptic" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'post-apocalyptic')">Post-apocalyptic</button><button id="slice_of_life" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'slice_of_life')">Slice of Life</button><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button></div></div></p></div></div></div>
+## 6. Monster{.album .crime .mystery .psychological_thriller data-country="Japan" data-year="1994" data-rank="6"}
+<div class="album-container"><div class="album-image">![](../img/manga_monster.jpg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (1994–2001)<br><strong>Author:</strong> Naoki Urusawa<br><strong>Chapters:</strong> 162<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="crime" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'crime')">Crime</button><button id="mystery" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'mystery')">Mystery</button><button id="psychological_thriller" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'psychological_thriller')">Psychological Thriller</button></div></div></p></div></div></div>
+## 5. Nausicaä of the Valley of the Wind{.album .post-apocalyptic .adventure .science_fiction .war data-country="Japan" data-year="1982" data-rank="5"}
+<div class="album-container"><div class="album-image">![](../img/manga_nausicaä.jpeg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (1982–1994)<br><strong>Author:</strong> Hayao Miyazaki<br><strong>Chapters:</strong> 59<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="post-apocalyptic" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'post-apocalyptic')">Post-apocalyptic</button><button id="adventure" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'adventure')">Adventure</button><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="war" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'war')">War</button></div></div></p></div></div></div>
+## 4. Vinland Saga{.album .historical .adventure .drama data-country="Japan" data-year="2005" data-rank="4"}
+<div class="album-container"><div class="album-image">![](../img/manga_vinland.jpeg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (2005–2025)<br><strong>Author:</strong> Makoto Yukimura<br><strong>Chapters:</strong> 220<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="historical" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'historical')">Historical</button><button id="adventure" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'adventure')">Adventure</button><button id="drama" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'drama')">Drama</button></div></div></p></div></div></div>
+## 3. Land of the Lustrous{.album .fantasy .post-apocalyptic .tragedy .surealism data-country="Japan" data-year="2012" data-rank="3"}
+<div class="album-container"><div class="album-image">![](../img/manga_hnk.jpeg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (2012–2024)<br><strong>Author:</strong> Haruko Ichikawa<br><strong>Chapters:</strong> 108<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="fantasy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'fantasy')">Fantasy</button><button id="post-apocalyptic" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'post-apocalyptic')">Post-apocalyptic</button><button id="tragedy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'tragedy')">Tragedy</button><button id="surealism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'surealism')">Surealism</button></div></div></p></div></div></div>
+## 2. Aria{.album .iyashikei .slice_of_life data-country="Japan" data-year="2001" data-rank="2"}
+<div class="album-container"><div class="album-image">![](../img/manga_aria.jpg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (2001–2008)<br><strong>Author:</strong> Kozue Amano<br><strong>Chapters:</strong> 70<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="iyashikei" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'iyashikei')">Iyashikei</button><button id="slice_of_life" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'slice_of_life')">Slice of Life</button></div></div></p></div></div></div>
+## 1. One Piece{.album .pirates .adventure .fantasy .action .mystery data-country="Japan" data-year="1997" data-rank="1"}
+<div class="album-container"><div class="album-image">![](../img/manga_onepiece.jpg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (1997–Ongoing)<br><strong>Author:</strong> Eiichiro Oda<br><strong>Chapters:</strong> 1196<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="pirates" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'pirates')">Pirates</button><button id="adventure" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'adventure')">Adventure</button><button id="fantasy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'fantasy')">Fantasy</button><button id="action" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'action')">Action</button><button id="mystery" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'mystery')">Mystery</button></div></div></p></div></div></div>
+</div>
+
+<br>
+
+<script>
+
+function sortSections(by = "year", direction = "desc", numeric = true) {
+  const container = document.querySelector(".albums");
+  const sections = Array.from(container.querySelectorAll("section"));
+  sections.sort((a, b) => {
+    let aVal = a.dataset[by];
+    let bVal = b.dataset[by];
+
+    if (numeric) {
+      aVal = Number(aVal);
+      bVal = Number(bVal);
+      return direction === "desc" ? bVal - aVal : aVal - bVal;
+    } else {
+      return direction === "desc"
+        ? bVal.localeCompare(aVal)
+        : aVal.localeCompare(bVal);
+    }
+  });
+
+  sections.forEach(section => container.appendChild(section));
+}
+
+//// TAG/TIER FILTERS ////
+
+let tagFilterActive = false;
+let selectedTag = "";
+
+function updateAlbumVisibility() {
+    const container = document.querySelector(".albums");
+    const sections = Array.from(container.querySelectorAll("section"));
+    sections.forEach(album => {
+        let visible = true;
+        
+        if (tagFilterActive && !album.classList.contains(selectedTag)) {
+            visible = false;
+        }
+        
+        album.style.display = visible ? "" : "none";
+    });
+}
+
+function toggleTag(button, tagname) {
+    const activateFilter = selectedTag != tagname;
+
+    if (activateFilter) {
+        // Activate filter
+        //filterTags(false, tagname); // reset
+        filterTags(true, tagname);
+        selectedTag = tagname;
+    } else {
+        // Deactivate filter
+        filterTags(false, tagname);
+        selectedTag = "";
+    }
+}
+
+function filterTags(activate, tagname) {
+
+    const container = document.querySelector(".albums");
+    const buttons = Array.from(container.querySelectorAll("button"));
+
+    tagFilterActive = activate;
+    selectedTag = activate ? tagname : null;
+    updateAlbumVisibility();
+
+    buttons.forEach(button => {
+      if (activate) {
+          if (button.id !== tagname) {
+              button.classList.remove("bg-success");
+              button.classList.add("bg-warning");
+          } else {
+              button.classList.remove("bg-warning");
+              button.classList.add("bg-success");
+          }
+      } else {
+          button.classList.remove("bg-warning");
+          button.classList.remove("bg-success");
+          button.classList.add("bg-primary");
+      }
+    });
+}
+</script>

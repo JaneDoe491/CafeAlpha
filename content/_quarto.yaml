@@ -1,0 +1,42 @@
+project:
+  type: website
+
+website:
+  title: "Café Alpha"
+  bread-crumbs: false
+  navbar:
+    background: "#769FCD"
+    foreground: '#F7FBFC'
+    search: true
+    left:
+      - href: index.qmd
+        text: Home
+      - about.qmd
+
+    right:
+      - icon: git
+        href: https://github.com/JaneDoe491/CafeAlpha
+        aria-label: GitHub
+
+  sidebar:   
+    style: docked
+    search: false
+    background: "#D6E6F2"
+    logo: img/alpha.png
+    collapse-level: 3
+    contents: 
+      - auto: library
+      # - auto: lounge
+
+format:
+  html:
+    theme:
+      light: [cosmo, custom.scss]
+      dark: [darkly]
+    css: styles.css
+    toc: true
+
+#bibliography: refs.bib
+
+
+

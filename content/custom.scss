@@ -1,0 +1,68 @@
+/*-- scss:defaults --*/
+
+$primary: #1abc9c;
+$secondary: #2c3e50;
+$success: #198754;
+$info: #0dcaf0;
+$warning: #ffc107;
+$danger: #dc3545;
+$light: #f8f9fa;
+$dark: #212529;
+
+$navbar-bg: $secondary;        // Current secondary background
+$navbar-fg: $light;            // Light foreground text
+
+/*-- scss:rules --*/
+
+:root {
+  --bs-primary: #{$primary};
+  --bs-secondary: #{$secondary};
+  --bs-success: #{$success};
+  --bs-info: #{$info};
+  --bs-warning: #{$warning};
+  --bs-danger: #{$danger};
+  --bs-light: #{$light};
+  --bs-dark: #{$dark};
+}
+
+:root {
+  --bs-primary-rgb: #{hex-to-rgb($primary)};
+  --bs-secondary-rgb: #{hex-to-rgb($secondary)};
+  --bs-success-rgb: #{hex-to-rgb($success)};
+  --bs-info-rgb: #{hex-to-rgb($info)};
+  --bs-warning-rgb: #{hex-to-rgb($warning)};
+  --bs-danger-rgb: #{hex-to-rgb($danger)};
+  --bs-light-rgb: #{hex-to-rgb($light)};
+  --bs-dark-rgb: #{hex-to-rgb($dark)};
+}
+
+/*-- scss:rules --*/
+
+// for buttons etc. bg must for some reason override auto-generated --bslib-color-bg, which doesn't work
+.bg-primary { background-color: $primary !important; }
+.bg-secondary { background-color: $secondary !important; }
+.bg-info { background-color: $info !important; }
+.bg-success { background-color: $success !important; }
+.bg-warning { background-color: $warning !important; }
+
+body {
+  color: var(--bs-dark);
+}
+
+a {
+  color: var(--bs-primary);
+  
+  &:hover {
+    color: darken($primary, 10%);
+  }
+}
+
+.btn-primary {
+  background-color: var(--bs-primary);
+  border-color: var(--bs-primary);
+}
+
+.btn-secondary {
+  background-color: var(--bs-secondary);
+  border-color: var(--bs-secondary);
+}

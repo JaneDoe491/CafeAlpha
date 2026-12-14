@@ -1,0 +1,144 @@
+---
+title: "Top 100 Novels"
+format: html
+toc: false
+echo: false
+draft: true
+image: "../img/listings_cover_books.jpg"
+---
+
+{{COMPLETION}}
+
+::: {.callout-note title="Tip"}
+- Click on a <span class="badge bg-primary rounded-pill text-white">Genre Tag</span> to filter the list
+- Click on a  <span class="badge bg-success rounded-pill text-white">Selected Tag</span> to deactive the filter
+:::
+
+<div class="d-flex flex-row gap-2">
+<div class="dropdown">
+<button class="btn btn-primary dropdown-toggle text-white" type="button"
+        data-bs-toggle="dropdown" aria-expanded="false">
+    Sort
+</button>
+<ul class="dropdown-menu">
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('rank','desc'); return false;">
+        Rank (descending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('rank','asc'); return false;">
+        Rank (ascending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('year','desc'); return false;">
+        Year (descending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('year','asc'); return false;">
+        Year (ascending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('country','asc',false); return false;">
+        Country
+    </a>
+    </li>
+</ul>
+</div>
+</div>
+
+{{CONTENT}}
+
+<br>
+
+<script>
+
+function sortSections(by = "year", direction = "desc", numeric = true) {
+  const container = document.querySelector(".albums");
+  const sections = Array.from(container.querySelectorAll("section"));
+  sections.sort((a, b) => {
+    let aVal = a.dataset[by];
+    let bVal = b.dataset[by];
+
+    if (numeric) {
+      aVal = Number(aVal);
+      bVal = Number(bVal);
+      return direction === "desc" ? bVal - aVal : aVal - bVal;
+    } else {
+      return direction === "desc"
+        ? bVal.localeCompare(aVal)
+        : aVal.localeCompare(bVal);
+    }
+  });
+
+  sections.forEach(section => container.appendChild(section));
+}
+
+//// TAG/TIER FILTERS ////
+
+let tagFilterActive = false;
+let selectedTag = "";
+
+function updateAlbumVisibility() {
+    const container = document.querySelector(".albums");
+    const sections = Array.from(container.querySelectorAll("section"));
+    sections.forEach(album => {
+        let visible = true;
+        
+        if (tagFilterActive && !album.classList.contains(selectedTag)) {
+            visible = false;
+        }
+        
+        album.style.display = visible ? "" : "none";
+    });
+}
+
+function toggleTag(button, tagname) {
+    const activateFilter = selectedTag != tagname;
+
+    if (activateFilter) {
+        // Activate filter
+        //filterTags(false, tagname); // reset
+        filterTags(true, tagname);
+        selectedTag = tagname;
+    } else {
+        // Deactivate filter
+        filterTags(false, tagname);
+        selectedTag = "";
+    }
+}
+
+function filterTags(activate, tagname) {
+
+    const container = document.querySelector(".albums");
+    const buttons = Array.from(container.querySelectorAll("button"));
+
+    tagFilterActive = activate;
+    selectedTag = activate ? tagname : null;
+    updateAlbumVisibility();
+
+    buttons.forEach(button => {
+      if (activate) {
+          if (button.id !== tagname) {
+              button.classList.remove("bg-success");
+              button.classList.add("bg-warning");
+          } else {
+              button.classList.remove("bg-warning");
+              button.classList.add("bg-success");
+          }
+      } else {
+          button.classList.remove("bg-warning");
+          button.classList.remove("bg-success");
+          button.classList.add("bg-primary");
+      }
+    });
+}
+</script>

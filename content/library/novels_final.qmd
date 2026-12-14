@@ -1,0 +1,224 @@
+---
+title: "Top 100 Novels"
+format: html
+toc: false
+echo: false
+daft: false
+image: "../img/listings_cover_books.jpg"
+---
+
+Completion: 40%
+
+::: {.callout-note title="Tip"}
+- Click on a <span class="badge bg-primary rounded-pill text-white">Genre Tag</span> to filter the list
+- Click on a  <span class="badge bg-success rounded-pill text-white">Selected Tag</span> to deactive the filter
+:::
+
+<div class="d-flex flex-row gap-2">
+<div class="dropdown">
+<button class="btn btn-primary dropdown-toggle text-white" type="button"
+        data-bs-toggle="dropdown" aria-expanded="false">
+    Sort
+</button>
+<ul class="dropdown-menu">
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('rank','desc'); return false;">
+        Rank (descending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('rank','asc'); return false;">
+        Rank (ascending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('year','desc'); return false;">
+        Year (descending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('year','asc'); return false;">
+        Year (ascending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('country','asc',false); return false;">
+        Country
+    </a>
+    </li>
+</ul>
+</div>
+</div>
+
+<div class="albums">## 40. John Scalzi - The Kaiju Preservation Society{.album .science_fiction data-country="USA" data-year="2022" data-rank="40"}
+<div class="album-container"><div class="album-image">![](../img/book_kaiju_ps.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 USA (2022)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button></div></div></p></div></div></div>
+## 39. Yōko Ogawa - The Housekeeper and the Professor{.album .literary_fiction data-country="Japan" data-year="2006" data-rank="39"}
+<div class="album-container"><div class="album-image">![](../img/book_housekeeper_professor.jpg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (2006)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="literary_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'literary_fiction')">Literary Fiction</button></div></div></p></div></div></div>
+## 38. José Saramago - Blindness{.album .post-apocalyptic data-country="Portugal" data-year="1995" data-rank="38"}
+<div class="album-container"><div class="album-image">![](../img/book_blindness.jpg)</div><div class="album-info"><div><p class="mb-0">🇵🇹 Portugal (1995)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="post-apocalyptic" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'post-apocalyptic')">Post-apocalyptic</button></div></div></p></div></div></div>
+## 37. Kim Stanley Robinson - The Ministry for the Future{.album .science_fiction .climate_change data-country="United States" data-year="2020" data-rank="37"}
+<div class="album-container"><div class="album-image">![](../img/book_ministry_future.jpeg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 United States (2020)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="climate_change" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'climate_change')">Climate Change</button></div></div></p></div></div></div>
+## 36. Ray Bradbury - Fahrenheit 451{.album .dystopian data-country="United States" data-year="1953" data-rank="36"}
+<div class="album-container"><div class="album-image">![](../img/books_fahrenheit_451.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 United States (1953)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="dystopian" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'dystopian')">Dystopian</button></div></div></p></div></div></div>
+## 35. Philip K. Dick - Do Androids Dream of Electric Sheep? {.album .science_fiction .cyberpunk data-country="United States" data-year="1968" data-rank="35"}
+<div class="album-container"><div class="album-image">![](../img/book_androids_sheep.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 United States (1968)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="cyberpunk" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'cyberpunk')">Cyberpunk</button></div></div></p></div></div></div>
+## 34. Adrian Tchaikovsky - Alien Clay{.album .science_fiction .space .dystopian data-country="United Kingdom" data-year="2024" data-rank="34"}
+<div class="album-container"><div class="album-image">![](../img/book_alien_clay.jpg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (2024)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="space" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'space')">Space</button><button id="dystopian" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'dystopian')">Dystopian</button></div></div></p></div></div></div>
+## 33. Arthur C. Clake - Childhood’s End{.album .science_fiction .paranormal_fiction .space data-country="United Kingdom" data-year="1953" data-rank="33"}
+<div class="album-container"><div class="album-image">![](../img/book_childhodos_end.jpg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (1953)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="paranormal_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'paranormal_fiction')">Paranormal Fiction</button><button id="space" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'space')">Space</button></div></div></p></div></div></div>
+## 32. Chinua Achebe - Things Fall Apart{.album .historical_fiction .colonialism data-country="Nigeria" data-year="1958" data-rank="32"}
+<div class="album-container"><div class="album-image">![](../img/book_ThingsFallApart.jpg)</div><div class="album-info"><div><p class="mb-0">🇳🇬 Nigeria (1958)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="historical_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'historical_fiction')">Historical Fiction</button><button id="colonialism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'colonialism')">Colonialism</button></div></div></p></div></div></div>
+## 31. Ursula K. Le Guin - A Wizard of Earthsea{.album .high_fantasy data-country="United States" data-year="1968" data-rank="31"}
+<div class="album-container"><div class="album-image">![](../img/book_wizard_earthsea.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 United States (1968)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="high_fantasy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'high_fantasy')">High Fantasy</button></div></div></p></div></div></div>
+## 30. Arthur C. Clake - Rendezvous with Rama{.album .science_fiction .space data-country="United Kingdom" data-year="1973" data-rank="30"}
+<div class="album-container"><div class="album-image">![](../img/book_rendezvous_rama.jpeg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (1973)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="space" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'space')">Space</button></div></div></p></div></div></div>
+## 29. Sally Rooney - Beautiful World, Where Are You{.album .literary_fiction .romance data-country="Ireland" data-year="2021" data-rank="29"}
+<div class="album-container"><div class="album-image">![](../img/book_beautiful_world.jpg)</div><div class="album-info"><div><p class="mb-0">🇮🇪 Ireland (2021)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="literary_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'literary_fiction')">Literary Fiction</button><button id="romance" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'romance')">Romance</button></div></div></p></div></div></div>
+## 28. Joseph Boyden - Three Day Road{.album .historical_fiction .war .colonialism data-country="Canada" data-year="2005" data-rank="28"}
+<div class="album-container"><div class="album-image">![](../img/book_three_day_oad.jpg)</div><div class="album-info"><div><p class="mb-0">🇨🇦 Canada (2005)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="historical_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'historical_fiction')">Historical Fiction</button><button id="war" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'war')">War</button><button id="colonialism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'colonialism')">Colonialism</button></div></div></p></div></div></div>
+## 27. Mark Z. Danielewski - House of Leaves{.album .horror .postmodernism .mystery data-country="United States" data-year="2000" data-rank="27"}
+<div class="album-container"><div class="album-image">![](../img/book_house_leaves.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 United States (2000)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="horror" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'horror')">Horror</button><button id="postmodernism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'postmodernism')">Postmodernism</button><button id="mystery" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'mystery')">Mystery</button></div></div></p></div></div></div>
+## 26. Kazuo Ishiguo - Klara and the Sun{.album .science_fiction .dystopian data-country="United Kingdom" data-year="2022" data-rank="26"}
+<div class="album-container"><div class="album-image">![](../img/book_klara_sun.jpg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (2022)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="dystopian" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'dystopian')">Dystopian</button></div></div></p></div></div></div>
+## 25. Ursula K. Le Guin - The Lathe of Heaven{.album .science_fiction data-country="United States" data-year="1971" data-rank="25"}
+<div class="album-container"><div class="album-image">![](../img/book_lathe_heaven.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 United States (1971)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button></div></div></p></div></div></div>
+## 24. Italo Calvino - If on a winter's night a traveler{.album .postmodernism data-country="Italy" data-year="1979" data-rank="24"}
+<div class="album-container"><div class="album-image">![](../img/book_winters_night.webp)</div><div class="album-info"><div><p class="mb-0">🇮🇹 Italy (1979)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="postmodernism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'postmodernism')">Postmodernism</button></div></div></p></div></div></div>
+## 23. Daniel Keyes - Flowers for Algernon{.album .science_fiction .tragedy .romance data-country="United States" data-year="1966" data-rank="23"}
+<div class="album-container"><div class="album-image">![](../img/book_flowers_algernon.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 United States (1966)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="tragedy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'tragedy')">Tragedy</button><button id="romance" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'romance')">Romance</button></div></div></p></div></div></div>
+## 22. Elif Shafak - Honour{.album .literary_fiction .family .crime data-country="Turkey" data-year="2012" data-rank="22"}
+<div class="album-container"><div class="album-image">![](../img/book_honour.jpg)</div><div class="album-info"><div><p class="mb-0">🇹🇷 Turkey (2012)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="literary_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'literary_fiction')">Literary Fiction</button><button id="family" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'family')">Family</button><button id="crime" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'crime')">Crime</button></div></div></p></div></div></div>
+## 21. Douglas Adams - The Hitchhiker’s Guide to the Galaxy{.album .science_fiction .comedy .space data-country="United Kingdom" data-year="1979" data-rank="21"}
+<div class="album-container"><div class="album-image">![](../img/book_hitchhikers_guide.jpg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (1979)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="comedy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'comedy')">Comedy</button><button id="space" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'space')">Space</button></div></div></p></div></div></div>
+## 20. Charlotte Brontë - Jane Eyre{.album .gothic .bildungsroman data-country="United Kingdom" data-year="1847" data-rank="20"}
+<div class="album-container"><div class="album-image">![](../img/book_jane_eyre.jpeg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (1847)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="gothic" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'gothic')">Gothic</button><button id="bildungsroman" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'bildungsroman')">Bildungsroman</button></div></div></p></div></div></div>
+## 19. Philip K. Dick - Ubik{.album .science_fiction .surrealism data-country="United States" data-year="1969" data-rank="19"}
+<div class="album-container"><div class="album-image">![](../img/book_ubik.jpeg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 United States (1969)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="surrealism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'surrealism')">Surrealism</button></div></div></p></div></div></div>
+## 18. Susan Abulhawa - Against the Loveless World{.album .literary_fiction .colonialism .romance data-country="United Kingdom" data-year="2019" data-rank="18"}
+<div class="album-container"><div class="album-image">![](../img/book_against_lovless.jpg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (2019)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="literary_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'literary_fiction')">Literary Fiction</button><button id="colonialism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'colonialism')">Colonialism</button><button id="romance" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'romance')">Romance</button></div></div></p></div></div></div>
+## 17. Haruki Murakami - The Wind-Up Bird Chronicle{.album .magical_realism data-country="Japan" data-year="1997" data-rank="17"}
+<div class="album-container"><div class="album-image">![](../img/book_bird_chronicle.jpg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (1997)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="magical_realism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'magical_realism')">Magical Realism</button></div></div></p></div></div></div>
+## 16. Mary Shelley - Frankenstein; or, The Modern Prometheus{.album .gothic .horror .science_fiction data-country="United Kingdom" data-year="1818" data-rank="16"}
+<div class="album-container"><div class="album-image">![](../img/book_frankenstein.jpg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (1818)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="gothic" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'gothic')">Gothic</button><button id="horror" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'horror')">Horror</button><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button></div></div></p></div></div></div>
+## 15. Scott Sigler - Aliens: Phalanx{.album .science_fiction .horror .space .war data-country="United States" data-year="2020" data-rank="15"}
+<div class="album-container"><div class="album-image">![](../img/book_aliens_phalanx.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 United States (2020)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="horror" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'horror')">Horror</button><button id="space" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'space')">Space</button><button id="war" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'war')">War</button></div></div></p></div></div></div>
+## 14. R. F. Kuang - Babel, or The Necessity of Violence: An Arcane History of the Oxford Translators' Revolution{.album .fantasy .alternative_history .colonialism data-country="United Kingdom" data-year="2022" data-rank="14"}
+<div class="album-container"><div class="album-image">![](../img/book_babel.jpg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (2022)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="fantasy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'fantasy')">Fantasy</button><button id="alternative_history" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'alternative_history')">Alternative History</button><button id="colonialism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'colonialism')">Colonialism</button></div></div></p></div></div></div>
+## 13. Fyodor Dostoevsky - Crime and Punishment{.album .literary_fiction .crime data-country="Russia" data-year="1866" data-rank="13"}
+<div class="album-container"><div class="album-image">![](../img/book_crime_punishment.jpeg)</div><div class="album-info"><div><p class="mb-0">🇷🇺 Russia (1866)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="literary_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'literary_fiction')">Literary Fiction</button><button id="crime" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'crime')">Crime</button></div></div></p></div></div></div>
+## 12. Italo Calvino - Invisible Cities{.album .postmodernism .magical_realism data-country="Italy" data-year="1972" data-rank="12"}
+<div class="album-container"><div class="album-image">![](../img/book_invisible_cities.jpg)</div><div class="album-info"><div><p class="mb-0">🇮🇹 Italy (1972)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="postmodernism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'postmodernism')">Postmodernism</button><button id="magical_realism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'magical_realism')">Magical Realism</button></div></div></p></div></div></div>
+## 11. M. L. Wang - The Sword of Kaigen{.album .fantasy .war .family .romance data-country="United States" data-year="2019" data-rank="11"}
+<div class="album-container"><div class="album-image">![](../img/book_sword_kaigen.png)</div><div class="album-info"><div><p class="mb-0">🇺🇸 United States (2019)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="fantasy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'fantasy')">Fantasy</button><button id="war" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'war')">War</button><button id="family" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'family')">Family</button><button id="romance" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'romance')">Romance</button></div></div></p></div></div></div>
+## 10. Ursula K. Le Guin - The Left Hand of Darkness{.album .science_fiction .space data-country="United States" data-year="1969" data-rank="10"}
+<div class="album-container"><div class="album-image">![](../img/book_left_hand.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 United States (1969)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="space" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'space')">Space</button></div></div></p></div></div></div>
+## 9. Octavia Butler - Kindred{.album .historical_fiction .low_fantasy data-country="United States" data-year="1979" data-rank="9"}
+<div class="album-container"><div class="album-image">![](../img/book_kindred.jpeg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 United States (1979)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="historical_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'historical_fiction')">Historical Fiction</button><button id="low_fantasy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'low_fantasy')">Low Fantasy</button></div></div></p></div></div></div>
+## 8. Kazuo Ishiguo - The Remains of the Day{.album .literary_fiction data-country="United Kingdom" data-year="1989" data-rank="8"}
+<div class="album-container"><div class="album-image">![](../img/book_remains_of_the_day.jpg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (1989)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="literary_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'literary_fiction')">Literary Fiction</button></div></div></p></div></div></div>
+## 7. China Miéville - The Scar{.album .new_weird .fantasy .steampunk data-country="United Kingdom" data-year="2004" data-rank="7"}
+<div class="album-container"><div class="album-image">![](../img/book_the_scar.jpg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (2004)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="new_weird" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'new_weird')">New Weird</button><button id="fantasy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'fantasy')">Fantasy</button><button id="steampunk" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'steampunk')">Steampunk</button></div></div></p></div></div></div>
+## 6. Marlen Haushofer - The Wall{.album .low_fantasy .post-apocalyptic .animals data-country="Germany" data-year="1963" data-rank="6"}
+<div class="album-container"><div class="album-image">![](../img/book_haushofer_wand.jpg)</div><div class="album-info"><div><p class="mb-0">🇩🇪 Germany (1963)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="low_fantasy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'low_fantasy')">Low Fantasy</button><button id="post-apocalyptic" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'post-apocalyptic')">Post-apocalyptic</button><button id="animals" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'animals')">Animals</button></div></div></p></div></div></div>
+## 5. Sally Rooney - Normal People{.album .literary_fiction .romance data-country="Ireland" data-year="2018" data-rank="5"}
+<div class="album-container"><div class="album-image">![](../img/book_normalpeople.jpg)</div><div class="album-info"><div><p class="mb-0">🇮🇪 Ireland (2018)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="literary_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'literary_fiction')">Literary Fiction</button><button id="romance" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'romance')">Romance</button></div></div></p></div></div></div>
+## 4. Mikhail Bulgakov - The Master and Margarita{.album .magical_realism .satire .romance data-country="Soviet Union" data-year="1973" data-rank="4"}
+<div class="album-container"><div class="album-image">![](../img/book_master_and_margarita.jpeg)</div><div class="album-info"><div><p class="mb-0">🇸🇺 Soviet Union (1973)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="magical_realism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'magical_realism')">Magical Realism</button><button id="satire" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'satire')">Satire</button><button id="romance" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'romance')">Romance</button></div></div></p></div></div></div>
+## 3. Adrian Tchaikovsky - Children of Time{.album .science_fiction .space .war data-country="United Kingdom" data-year="2015" data-rank="3"}
+<div class="album-container"><div class="album-image">![](../img/book_children_of_time.jpg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (2015)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="space" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'space')">Space</button><button id="war" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'war')">War</button></div></div></p></div></div></div>
+## 2. Ursula K. Le Guin - The Dispossessed (An Ambiguous Utopia){.album .science_fiction .political_fiction .space data-country="United States" data-year="1974" data-rank="2"}
+<div class="album-container"><div class="album-image">![](../img/book_dispossessed.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 United States (1974)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="science_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science_fiction')">Science Fiction</button><button id="political_fiction" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'political_fiction')">Political Fiction</button><button id="space" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'space')">Space</button></div></div></p></div></div></div>
+## 1. China Miéville - Perdido Street Station{.album .new_weird .fantasy .horror .steampunk data-country="United Kingdom" data-year="2000" data-rank="1"}
+<div class="album-container"><div class="album-image">![](../img/book_perdido.jpg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (2000)<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="new_weird" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'new_weird')">New Weird</button><button id="fantasy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'fantasy')">Fantasy</button><button id="horror" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'horror')">Horror</button><button id="steampunk" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'steampunk')">Steampunk</button></div></div></p></div></div></div>
+</div>
+
+<br>
+
+<script>
+
+function sortSections(by = "year", direction = "desc", numeric = true) {
+  const container = document.querySelector(".albums");
+  const sections = Array.from(container.querySelectorAll("section"));
+  sections.sort((a, b) => {
+    let aVal = a.dataset[by];
+    let bVal = b.dataset[by];
+
+    if (numeric) {
+      aVal = Number(aVal);
+      bVal = Number(bVal);
+      return direction === "desc" ? bVal - aVal : aVal - bVal;
+    } else {
+      return direction === "desc"
+        ? bVal.localeCompare(aVal)
+        : aVal.localeCompare(bVal);
+    }
+  });
+
+  sections.forEach(section => container.appendChild(section));
+}
+
+//// TAG/TIER FILTERS ////
+
+let tagFilterActive = false;
+let selectedTag = "";
+
+function updateAlbumVisibility() {
+    const container = document.querySelector(".albums");
+    const sections = Array.from(container.querySelectorAll("section"));
+    sections.forEach(album => {
+        let visible = true;
+        
+        if (tagFilterActive && !album.classList.contains(selectedTag)) {
+            visible = false;
+        }
+        
+        album.style.display = visible ? "" : "none";
+    });
+}
+
+function toggleTag(button, tagname) {
+    const activateFilter = selectedTag != tagname;
+
+    if (activateFilter) {
+        // Activate filter
+        //filterTags(false, tagname); // reset
+        filterTags(true, tagname);
+        selectedTag = tagname;
+    } else {
+        // Deactivate filter
+        filterTags(false, tagname);
+        selectedTag = "";
+    }
+}
+
+function filterTags(activate, tagname) {
+
+    const container = document.querySelector(".albums");
+    const buttons = Array.from(container.querySelectorAll("button"));
+
+    tagFilterActive = activate;
+    selectedTag = activate ? tagname : null;
+    updateAlbumVisibility();
+
+    buttons.forEach(button => {
+      if (activate) {
+          if (button.id !== tagname) {
+              button.classList.remove("bg-success");
+              button.classList.add("bg-warning");
+          } else {
+              button.classList.remove("bg-warning");
+              button.classList.add("bg-success");
+          }
+      } else {
+          button.classList.remove("bg-warning");
+          button.classList.remove("bg-success");
+          button.classList.add("bg-primary");
+      }
+    });
+}
+</script>
