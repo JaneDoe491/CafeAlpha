@@ -1,0 +1,16 @@
+[
+  {
+    "listing": "/index.html",
+    "items": [
+      "/library/films_final.html",
+      "/library/novels_final.html",
+      "/library/songs_final.html",
+      "/library/vg_final.html",
+      "/library/boardgames_final.html",
+      "/library/liveaction_final.html",
+      "/library/albums_final.html",
+      "/library/manga_final.html",
+      "/library/animated_final.html"
+    ]
+  }
+]
