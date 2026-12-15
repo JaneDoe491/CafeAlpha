@@ -1,10 +1,13 @@
 Title,CoverFile,Director,Year,Genres,Country,CountryName
 Princess Mononoke,filmcover_princess_mononoke.jpg,Hayao Miyazaki,1997,"Animation, Anime, Fantasy, Historical, Epic",JP,Japan
-Angel’s Egg,filmcover_angels_egg.jpg,Mamou Oshii,1985,"Animation, Anime, Surrealism, Gothic, Dark Fantasy, Slow Cinema",JP,Japan
+Spirited Away,filmcover_spiritedaway.jpg,Hayao Miyazaki,2001,"Animation, Anime, Coming-of-Age, Adventure, Fantasy, Isekai",JP,Japan
+Angel’s Egg,filmcover_angels_egg.jpg,Mamoru Oshii,1985,"Animation, Anime, Surrealism, Gothic, Dark Fantasy, Slow Cinema",JP,Japan
 2001: A Space Odyssey,filmcover_2001_space.jpg,Stanley Kubrick,1968,"Science Fiction, Space",US,USA
 A Scene at the Sea,filmcover_scene_sea.jpg,Takeshi Kitano,1991,"Slice of Life, Romance, Drama, Sports",JP,Japan
+Blade Runner,filmcover_bladerunner.jpg,Ridley Scott,1982,"Science Fiction, Tech-Noir, Cyberpunk, Dystopian, Artificial Intelligence",US,USA
 Alien,filmcover_alien.jpg,Ridley Scott,1979,"Science Fiction, Space, Horror",US,USA
 Seven Samurai,filmcover_seven_samurai.jpg,Akira Kurosawa,1954,"Chanbara, Historical, Epic, Drama",JP,Japan
+The Boy and the Heron,filmcover_boy_heron.jpg,Hayao Miyazaki,2023,"Animation, Anime, Coming-of-Age, Adventure, Isekai",JP,Japan
 Neon Genesis Evangelion: The End of Evangelion,filmcover_eoe.webp,"Hideaki Anno, Kazuya Tsurumaki",1997,"Animation, Anime, Psychological Drama, Mecha, Post-apocalyptic, Surrealism",JP,Japan
 Liz and the Blue Bird,filmcover_liz_blue.jpg,Naoko Yamada,2018,"Animation, Anime, Slice of Life, Music, School",JP,Japan
 Mulholland Drive,filmcover_mulholland.jpg,David Lynch,2001,"Mystery, Surrealism, Psychological Thriller, Neo-Noir",US,USA
@@ -23,8 +26,11 @@ Syndromes and a Century,filmcover_syndromes_century.jpg,Apichatpong Weerasethaku
 "Right Now, Wrong Then",filmcover_right_wrong.jpg,Hong Sang-soo,2015,Romance,KR,South Korea
 Edvard Munch,filmcover_munch.webp,Peter Watkins,1974,"Docudrama, Biopic, Psychological Drama",NO,Norway
 Harakiri,filmcover_harakiri.jpg,Masaki Kobayashi,1962,"Jidaigeki, Chanbara, Historical",JP,Japan
+There Will Be Blood,filmcover_therewillbeblood.jpg,Paul Thomas Anderson,2007,"Historical, Psychological Drama",US,USA
 To Be or Not to Be,filmcover_to_be.jpg,Ernst Lubitsch,1942,"Satire, Comedy, Spy, War",US,USA
 A Bride for Rip Van Winkle,filmcover_bride_rip.jpg,Shunji Iwai,2016,Drama,JP,Japan
+Ran,filmcover_ran.jpg,Akira Kurosawa,1985,"Historical, Tragedy, Jidaigeki, War, Epic",JP,Japan
+Ghost in the Shell,filmcover_ghostintheshell.jpg,Mamoru Oshii,1995,"Animation, Anime, Cyberpunk, Tech-Noir, Artificial Intelligence",JP,Japan
 Aftersun,filmcover_aftersun.jpg,Charlotte Wells,2022,"Family Drama, Slice of Life",GB,United Kingdom
 Aliens,filmcover_aliens.jpg,James Cameron,1986,"Action, Space, Horor",US,USA
 Raise the Red Lantern,filmcover_raise_red.jpg,Zhang Yimou,1991,"Drama, Historical, Fifth Generation",CN,China
@@ -35,7 +41,10 @@ The Cranes Are Flying,filmcover_cranes_flying.jpg,Mikhail Kalatozov,1957,"Melodr
 Offside,filmcover_offside.webp,Jafar Panahi,2006,"New Iranian Cinema, Drama, Sports",IR,Iran
 Landscape in the Mist,filmcover_landscape_mist.jpg,Theo Angelopoulos,1988,"Road Movie, Drama, Coming-of-Age, Slow Cinema, Magical Realism",GR,Greece
 Woman in the Dunes,filmcover_woman_dunes.jpg,Hiiroshi Teshigahara,1964,"Japanese New Wave, Psychological Drama, Chamber Film",JP,Japan
+The Godfather,filmcover_godfather.jpg,Francis Ford Coppola,1972,"Drama, New Hollywood, Mafia Film, Gangster Film",US,USA
+Come and See,filmcover_come_and_see.jpg,Elem Klimov,1985," War, Historical, Psychological Drama",USSR,Soviet Union
 Pulse,filmcover_pulse.webp,Kiyoshi Kurosawa,2001,"J-Horror, Psychological Horror, Digital Horror, Mystery",JP,Japan
+Andrei Rublev,filmcover_andrei_rublev.jpg,Andrei Tarkovsky,1966,"Historical, Biopic, Medieval, Epic, Religious Film",USSR,Soviet Union
 Army of Shadows,filmcover_army_shadows.jpg,Jean-Pierre Melville,1969,"War, Historical, Thriller, Drama",FR,France
 Casablanca,filmcover_casablanca.jpg,Michael Curtiz,1942,"Romance, Drama, War, Film Noir",US,USA
 Malcolm X,filmcover_malcolmx.jpg,Spike Lee,1992,"Biopic, Historical, Political Drama",US,USA
@@ -44,18 +53,30 @@ Twenty-Four Eyes,filmcover_24_eyes.jpg,Keisuke Kinoshita,1954,"Melodrama, Histor
 The Seventh Seal,filmcover_seventh_seal.jpg,Ingmar Bergman,1957,"Historical, Low Fantasy, Psychological Drama",SE,Sweden
 Heart Attack,filmcover_heartattack.jpg,Nawapol Thamrongrattanarit,2015,"Romantic Comedy, Drama",TH,Thailand
 Sunrise: A Song of Two Humans,filmcover_sunrise_song.jpg,F. W. Murnau,1927,Melodrama,US,USA
+Close-Up,filmcover_closeup.jpg,Abbas Kiarostami,1990,"Docudrama, Legal Drama, New Iranian Cinema, Postmodernism",IR,Iran
+Sonatine,filmcover_sonatine.jpg,Takeshi Kitano,1993,"Yakuza eiga, Black Comedy, Drama",JP,Japan
 Kaili Blues,filmcover_kaili_blues.jpg,Bi Gan,2015,"Drama, Road Movie, Slow Cinema",CN,China
 Millennium Actress,filmcover_millennium_actress.jpg,Satoshi Kon,2001,"Animation, Anime, Romance, Postmodernism",JP,Japan
 The Great Dictator,filmcover_great_dictator.jpg,Charlie Chaplin,1940,"Satire, Slapstick, War, Political Drama",US,USA
 Nimona,filmcover_nimona.jpg,"Nick Bruno, Troy Quane",2023,"Animation, Fantasy, Sword and Sorcery, Science Fiction, Buddy, Comedy",US,USA
 Children of Men,filmcover_children_of_men.jpg,Alfonso Cuarón,2006,"Dystopian, Drama, Thriller",GB,United Kingdom
+Where Is the Friend's House?,filmcover_where_friend.jpg,Abbas Kiarostami,1987,"Drama, New Iranian Cinema",IR,Iran
+"Dr. Strangelove, or: How I Learned to Stop Worrying and Love the Bomb",filmcover_strangelove.jpg,Stanley Kubrick,1964,"Satire, Black Comedy, War",UK,United Kingdom
+First Cow,filmcover_firstcow.jpg,Kelly Reichardt,2019,"Historical, Buddy, Revisionist Western",US,USA
+The Empire Strikes Back,filmcover_empirestrikesback.jpg,Irvin Kershner,1980,"Space Opera, Epic",US,USA
 Bicycle Thieves,filmcover_bicycle_thieves.jpg,Vittorio De Sica,1948,"Italian Neorealism, Drama",IT,Italy
 Son of the White Mare,filmcover_white_mare.jpg,Marcell Jankovics,1981,"Animation, Surrealism, Fairy Tale, High Fantasy",HU,Hungary
 A Man Escaped,filmcover_man_escaped.jpg,Robert Bresson,1956,"Drama, Prison film",FR,France
+Perfect Blue,filmcover_perfect_blue.jpg,Satoshi Kon,1998,"Animation, Anime, Psychological Thriller, Mystery, Psychological Horror, Postmodernism",JP,Japan
+La haine,filmcover_lahaine.jpg,Mathieu Kassovitz,1995,"Drama, Hood Film, Crime, Slice of Life",FR,France
 A New Leaf,filmcover_new_leaf.jpg,Elaine May,1971,"New Hollywood, Romantic Comedy",US,USA
-Days of Heaven,filmcover_daysofheaven.webp,Terrence Malick,1978,"Drama, New Hollywood, Romance",US,USA
+Marriage Story,filmcover_marriage_story.jpg,Noah Baumbach,2019,"Drama, Family Drama",US,USA
 The Holdovers,filmcover_holdovers.jpg,Alexander Payne,2023,"Christmas, Drama, Comedy, Coming-of-Age, School",US,USA
 Don’t Go Breaking My Heart,filmcover_dontgobreaking.jpg,Johnnie To,2011,Romantic Comedy,HK,Hong Kong
+Days of Heaven,filmcover_daysofheaven.webp,Terrence Malick,1978,"Drama, New Hollywood, Romance",US,USA
 House,filmcover_hausu.jpg,Nobuhiko Obayashi,1977,"Comedy, Horror, Haunted House, Surrealism, Absurdist Comedy",JP,Japan
 Sing Sing,filmcover_singsing.jpg,Greg Kwedar,2023,"Drama, Prison film",US,USA
+The King of Comedy,filmcover_kingofcomedy.jpg,Martin Scorsese,1982,"Black Comedy, Satire, Drama, New Hollywood",US,USA
+The Wailing,filmcover_wailing.jpg,Na Hong-jin,2016,"Mystery, Supernatural Horror, K-Horror, Folk Horror",KR,South Korea
 "Two Days, One Night",filmcover_deuxjours.jpg,"Jean-Pierre Dardenne, Luc Dardenne",2014,Drama,FR,France
+Make Way for Tomorrow,filmcover_make_way_tomorrow.jpg,Leo McCarey,1937,"Drama, Family Drama",US,USA

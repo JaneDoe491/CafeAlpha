@@ -9,7 +9,7 @@ image: "../img/listings_cover_film.jpg"
 
 {{COMPLETION}}
 
-This list is limited to one film per director (or else Miyazaki would dominate the top 10...)
+Limited to a maximum of three films per director!
 
 ::: {.callout-note title="Tip"}
 - Click on a <span class="badge bg-primary rounded-pill text-white">Genre Tag</span> to filter the list
