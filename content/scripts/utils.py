@@ -67,7 +67,7 @@ def rescale_images(directory, pattern, width=None, height=None, output_dir=None)
 
     os.makedirs(output_dir, exist_ok=True)
 
-    extensions = ['*.jpg', '*.jpeg', '*.png', '*.bmp', '*.gif', '*.tiff']
+    extensions = ['*.jpg', '*.jpeg', '*.png', '*.bmp', '*.gif', '*.tiff', '*.webp']
     processed = []
 
     for ext in extensions:

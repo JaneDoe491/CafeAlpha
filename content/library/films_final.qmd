@@ -9,7 +9,7 @@ image: "../img/listings_cover_film.jpg"
 
 Completion: 81%
 
-Limited to a maximum of three films per director!
+Limited to a maximum of three films per director! Documentary films can be found in a [separate list](doc_final.qmd).
 
 ::: {.callout-note title="Tip"}
 - Click on a <span class="badge bg-primary rounded-pill text-white">Genre Tag</span> to filter the list

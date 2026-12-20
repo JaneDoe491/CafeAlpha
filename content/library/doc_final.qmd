@@ -1,0 +1,172 @@
+---
+title: "Top 50 Documentary Films"
+format: html
+toc: false
+echo: false
+daft: false
+image: "../img/listings_cover_doc.jpg"
+---
+
+Completion: 28%
+
+::: {.callout-note title="Tip"}
+- Click on a <span class="badge bg-primary rounded-pill text-white">Genre Tag</span> to filter the list
+- Click on a  <span class="badge bg-success rounded-pill text-white">Selected Tag</span> to deactive the filter
+:::
+
+<div class="d-flex flex-row gap-2">
+<div class="dropdown">
+<button class="btn btn-primary dropdown-toggle text-white" type="button"
+        data-bs-toggle="dropdown" aria-expanded="false">
+    Sort
+</button>
+<ul class="dropdown-menu">
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('rank','desc'); return false;">
+        Rank (descending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('rank','asc'); return false;">
+        Rank (ascending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('year','desc'); return false;">
+        Year (descending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('year','asc'); return false;">
+        Year (ascending)
+    </a>
+    </li>
+    <li>
+    <a class="dropdown-item" href="#"
+        onclick="sortSections('country','asc',false); return false;">
+        Country
+    </a>
+    </li>
+</ul>
+</div>
+</div>
+
+<div class="albums">## 14. Encounters at the End of the World{.album .antarctica .nature .science data-country="USA" data-year="2007" data-rank="14"}
+<div class="album-container"><div class="album-image">![](../img/doccover_encounters.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 USA (2007)<br><strong>Director:</strong> Werner Herzog<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="antarctica" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'antarctica')">Antarctica</button><button id="nature" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'nature')">Nature</button><button id="science" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'science')">Science</button></div></div></p></div></div></div>
+## 13. Grizzly Man{.album .canada .biography .nature .animals data-country="USA" data-year="2005" data-rank="13"}
+<div class="album-container"><div class="album-image">![](../img/doccover_grizzlyman.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 USA (2005)<br><strong>Director:</strong> Werner Herzog<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="canada" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'canada')">Canada</button><button id="biography" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'biography')">Biography</button><button id="nature" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'nature')">Nature</button><button id="animals" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'animals')">Animals</button></div></div></p></div></div></div>
+## 12. I Am Not Your Negro{.album .usa .essay .politics .historical .racism .civil_rights data-country="USA" data-year="2016" data-rank="12"}
+<div class="album-container"><div class="album-image">![](../img/doccover_iamnotyournegro.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 USA (2016)<br><strong>Director:</strong> Raoul Peck<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="usa" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'usa')">USA</button><button id="essay" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'essay')">Essay</button><button id="politics" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'politics')">Politics</button><button id="historical" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'historical')">Historical</button><button id="racism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'racism')">Racism</button><button id="civil_rights" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'civil_rights')">Civil Rights</button></div></div></p></div></div></div>
+## 11. Writing Hawa{.album .afghanistan .gender_apartheid .womens_rights .patriarchy .education data-country="Afghanistan" data-year="2025" data-rank="11"}
+<div class="album-container"><div class="album-image">![](../img/doccover_writinghawa.webp)</div><div class="album-info"><div><p class="mb-0">🇦🇫 Afghanistan (2025)<br><strong>Director:</strong> Najiba Noori<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="afghanistan" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'afghanistan')">Afghanistan</button><button id="gender_apartheid" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'gender_apartheid')">Gender Apartheid</button><button id="womens_rights" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'womens_rights')">Women’s Rights</button><button id="patriarchy" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'patriarchy')">Patriarchy</button><button id="education" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'education')">Education</button></div></div></p></div></div></div>
+## 10. Where Olive Trees Weep{.album .palestine .colonialism .apartheid .racism data-country="Palestine" data-year="2024" data-rank="10"}
+<div class="album-container"><div class="album-image">![](../img/doccover_olivetrees.webp)</div><div class="album-info"><div><p class="mb-0">🇵🇸 Palestine (2024)<br><strong>Director:</strong> Zaya Benazzo, Maurizio Benazzo<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="palestine" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'palestine')">Palestine</button><button id="colonialism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'colonialism')">Colonialism</button><button id="apartheid" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'apartheid')">Apartheid</button><button id="racism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'racism')">Racism</button></div></div></p></div></div></div>
+## 9. The Act of Killing{.album .indonesia .genocide .politics .history .cinma_vrit data-country="Denmark" data-year="2012" data-rank="9"}
+<div class="album-container"><div class="album-image">![](../img/doccover_actofkilling.webp)</div><div class="album-info"><div><p class="mb-0">🇩🇰 Denmark (2012)<br><strong>Director:</strong> Joshua Oppenheimer<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="indonesia" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'indonesia')">Indonesia</button><button id="genocide" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'genocide')">Genocide</button><button id="politics" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'politics')">Politics</button><button id="history" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'history')">History</button><button id="cinma_vrit" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'cinma_vrit')">Cinéma Vérité</button></div></div></p></div></div></div>
+## 8. The Cost of Growth{.album .europe .capitalism .degrowth .ecological_economics .grassroots_organizing data-country="Belgium" data-year="2025" data-rank="8"}
+<div class="album-container"><div class="album-image">![](../img/doccover_costofgrowth.webp)</div><div class="album-info"><div><p class="mb-0">🇧🇪 Belgium (2025)<br><strong>Director:</strong> Thomas Maddens<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="europe" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'europe')">Europe</button><button id="capitalism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'capitalism')">Capitalism</button><button id="degrowth" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'degrowth')">Degrowth</button><button id="ecological_economics" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'ecological_economics')">Ecological Economics</button><button id="grassroots_organizing" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'grassroots_organizing')">Grassroots Organizing</button></div></div></p></div></div></div>
+## 7. NAZA{.album .palestine .surveillance .technology .war .genocide .racism data-country="United Kingdom" data-year="2026" data-rank="7"}
+<div class="album-container"><div class="album-image">![](../img/doccover_naza.jpg)</div><div class="album-info"><div><p class="mb-0">🇬🇧 United Kingdom (2026)<br><strong>Director:</strong> Yuval Abraham, Rachel Szor<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="palestine" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'palestine')">Palestine</button><button id="surveillance" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'surveillance')">Surveillance</button><button id="technology" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'technology')">Technology</button><button id="war" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'war')">War</button><button id="genocide" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'genocide')">Genocide</button><button id="racism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'racism')">Racism</button></div></div></p></div></div></div>
+## 6. Baraka{.album .ethnographic .non-narrative .essay data-country="USA" data-year="1992" data-rank="6"}
+<div class="album-container"><div class="album-image">![](../img/doccover_baraka.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 USA (1992)<br><strong>Director:</strong> Ron Fricke<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="ethnographic" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'ethnographic')">Ethnographic</button><button id="non-narrative" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'non-narrative')">Non-Narrative</button><button id="essay" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'essay')">Essay</button></div></div></p></div></div></div>
+## 5. Minding the Gap{.album .usa .skating .coming-of-age .domestic_abuse data-country="USA" data-year="2018" data-rank="5"}
+<div class="album-container"><div class="album-image">![](../img/doccover_mindingthegap.jpg)</div><div class="album-info"><div><p class="mb-0">🇺🇸 USA (2018)<br><strong>Director:</strong> Bing Liu<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="usa" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'usa')">USA</button><button id="skating" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'skating')">Skating</button><button id="coming-of-age" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'coming-of-age')">Coming-of-Age</button><button id="domestic_abuse" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'domestic_abuse')">Domestic Abuse</button></div></div></p></div></div></div>
+## 4. Citizenfour{.album .usa .surveillance .technology data-country="USA" data-year="2014" data-rank="4"}
+<div class="album-container"><div class="album-image">![](../img/doccover_citizenfour.webp)</div><div class="album-info"><div><p class="mb-0">🇺🇸 USA (2014)<br><strong>Director:</strong> Laura Poitras<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="usa" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'usa')">USA</button><button id="surveillance" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'surveillance')">Surveillance</button><button id="technology" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'technology')">Technology</button></div></div></p></div></div></div>
+## 3. Hayao Miyazaki and the Heron{.album .art .animation .longitudinal data-country="Japan" data-year="2024" data-rank="3"}
+<div class="album-container"><div class="album-image">![](../img/doccover_hayao_heron.jpg)</div><div class="album-info"><div><p class="mb-0">🇯🇵 Japan (2024)<br><strong>Director:</strong> Kaku Arakawa<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="art" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'art')">Art</button><button id="animation" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'animation')">Animation</button><button id="longitudinal" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'longitudinal')">Longitudinal</button></div></div></p></div></div></div>
+## 2. American Doctor{.album .palestine .war .genocide .medicine .racism data-country="USA" data-year="2026" data-rank="2"}
+<div class="album-container"><div class="album-image">![](../img/doccover_americandoctor.webp)</div><div class="album-info"><div><p class="mb-0">🇺🇸 USA (2026)<br><strong>Director:</strong> Poh Si Teng<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="palestine" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'palestine')">Palestine</button><button id="war" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'war')">War</button><button id="genocide" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'genocide')">Genocide</button><button id="medicine" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'medicine')">Medicine</button><button id="racism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'racism')">Racism</button></div></div></p></div></div></div>
+## 1. No Other Land{.album .palestine .colonialism .apartheid .racism data-country="Palestine" data-year="2024" data-rank="1"}
+<div class="album-container"><div class="album-image">![](../img/doccover_nootherland.jpg)</div><div class="album-info"><div><p class="mb-0">🇵🇸 Palestine (2024)<br><strong>Director:</strong> Basel Adra, Hamdan Ballal, Yuval Abraham, Rachel Szor<br><div class="album-tags"><div class="d-flex flex-wrap gap-2 mb-0 mt-1"><button id="palestine" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'palestine')">Palestine</button><button id="colonialism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'colonialism')">Colonialism</button><button id="apartheid" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'apartheid')">Apartheid</button><button id="racism" class="badge bg-primary rounded-pill border-0 text-white" onclick="toggleTag(this, 'racism')">Racism</button></div></div></p></div></div></div>
+</div>
+
+<br>
+
+<script>
+
+function sortSections(by = "year", direction = "desc", numeric = true) {
+  const container = document.querySelector(".albums");
+  const sections = Array.from(container.querySelectorAll("section"));
+  sections.sort((a, b) => {
+    let aVal = a.dataset[by];
+    let bVal = b.dataset[by];
+
+    if (numeric) {
+      aVal = Number(aVal);
+      bVal = Number(bVal);
+      return direction === "desc" ? bVal - aVal : aVal - bVal;
+    } else {
+      return direction === "desc"
+        ? bVal.localeCompare(aVal)
+        : aVal.localeCompare(bVal);
+    }
+  });
+
+  sections.forEach(section => container.appendChild(section));
+}
+
+//// TAG/TIER FILTERS ////
+
+let tagFilterActive = false;
+let selectedTag = "";
+
+function updateAlbumVisibility() {
+    const container = document.querySelector(".albums");
+    const sections = Array.from(container.querySelectorAll("section"));
+    sections.forEach(album => {
+        let visible = true;
+        
+        if (tagFilterActive && !album.classList.contains(selectedTag)) {
+            visible = false;
+        }
+        
+        album.style.display = visible ? "" : "none";
+    });
+}
+
+function toggleTag(button, tagname) {
+    const activateFilter = selectedTag != tagname;
+
+    if (activateFilter) {
+        // Activate filter
+        //filterTags(false, tagname); // reset
+        filterTags(true, tagname);
+        selectedTag = tagname;
+    } else {
+        // Deactivate filter
+        filterTags(false, tagname);
+        selectedTag = "";
+    }
+}
+
+function filterTags(activate, tagname) {
+
+    const container = document.querySelector(".albums");
+    const buttons = Array.from(container.querySelectorAll("button"));
+
+    tagFilterActive = activate;
+    selectedTag = activate ? tagname : null;
+    updateAlbumVisibility();
+
+    buttons.forEach(button => {
+      if (activate) {
+          if (button.id !== tagname) {
+              button.classList.remove("bg-success");
+              button.classList.add("bg-warning");
+          } else {
+              button.classList.remove("bg-warning");
+              button.classList.add("bg-success");
+          }
+      } else {
+          button.classList.remove("bg-warning");
+          button.classList.remove("bg-success");
+          button.classList.add("bg-primary");
+      }
+    });
+}
+</script>
