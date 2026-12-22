@@ -1,0 +1,176 @@
+[
+  {
+    "parentNode":"Scavengers Reign",
+    "parentImg":"animatedcover_scavengersreign.jpg",
+    "childNode":"Rain World",
+    "edgeText":"Full Xenofiction"
+  },
+  {
+    "parentNode":"Scavengers Reign",
+    "parentImg":"animatedcover_scavengersreign.jpg",
+    "childNode":"Alien Clay",
+    "edgeText":"Prison escape"
+  },
+  {
+    "parentNode":"Scavengers Reign",
+    "parentImg":"animatedcover_scavengersreign.jpg",
+    "childNode":"Children of Time",
+    "edgeText":"Needs more spiders"
+  },
+  {
+    "parentNode":"Scavengers Reign",
+    "parentImg":"animatedcover_scavengersreign.jpg",
+    "childNode":"Subnautica",
+    "edgeText":"Underwater"
+  },
+  {
+    "parentNode":"Rain World",
+    "parentImg":"vgcover_rainworld.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Hollow Knight",
+    "parentImg":"vgcover_silksong.jpg",
+    "childNode":"Rain World",
+    "edgeText":"Even less forgiving"
+  },
+  {
+    "parentNode":"Alien Clay",
+    "parentImg":"book_alien_clay.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Citizen Sleeper",
+    "parentImg":"vgcover_citizensleeper.jpeg",
+    "childNode":"Scavengers Reign",
+    "edgeText":"Ecological horror"
+  },
+  {
+    "parentNode":"Citizen Sleeper",
+    "parentImg":"vgcover_citizensleeper.jpeg",
+    "childNode":"SIGNALIS",
+    "edgeText":"Psychological horror"
+  },
+  {
+    "parentNode":"Subnautica",
+    "parentImg":"vgcover_subnautica.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"SIGNALIS",
+    "parentImg":"vgcover_signalis.jpeg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"SIGNALIS",
+    "parentImg":"vgcover_signalis.jpeg",
+    "childNode":"Under the Skin",
+    "edgeText":"You’re alone in the universe"
+  },
+  {
+    "parentNode":"Outer Wilds",
+    "parentImg":"vgcover_outerwilds.jpg",
+    "childNode":"Scavengers Reign",
+    "edgeText":"Ecological horror"
+  },
+  {
+    "parentNode":"2001: A Space Odyssey",
+    "parentImg":"filmcover_2001_space.jpg",
+    "childNode":"Outer Wilds",
+    "edgeText":"Cozy"
+  },
+  {
+    "parentNode":"Blade Runner",
+    "parentImg":"filmcover_bladerunner.jpg",
+    "childNode":"Citizen Sleeper",
+    "edgeText":"You’re a refugee"
+  },
+  {
+    "parentNode":"Alien",
+    "parentImg":"filmcover_alien.jpg",
+    "childNode":"Blade Runner",
+    "edgeText":"Same universe"
+  },
+  {
+    "parentNode":"Alien",
+    "parentImg":"filmcover_alien.jpg",
+    "childNode":"Alien: Isolation",
+    "edgeText":"Step into Ripley’s shoes"
+  },
+  {
+    "parentNode":"Alien",
+    "parentImg":"filmcover_alien.jpg",
+    "childNode":"SIGNALIS",
+    "edgeText":"Lesbians"
+  },
+  {
+    "parentNode":"Alien: Isolation",
+    "parentImg":"vgcover_alieniso.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Planetes",
+    "parentImg":"manga_planetes.jpg",
+    "childNode":"Citizen Sleeper",
+    "edgeText":"As a video game"
+  },
+  {
+    "parentNode":"Planetes",
+    "parentImg":"manga_planetes.jpg",
+    "childNode":"Rendezvous with Rama",
+    "edgeText":"We’ve got visitors"
+  },
+  {
+    "parentNode":"Rendezvous with Rama",
+    "parentImg":"book_rendezvous_rama.jpeg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Rendezvous with Rama",
+    "parentImg":"book_rendezvous_rama.jpeg",
+    "childNode":"2001: A Space Odyssey",
+    "edgeText":"Same author"
+  },
+  {
+    "parentNode":"Silent Hill f",
+    "parentImg":"vgcover_silenthillf.jpg",
+    "childNode":"Pulse",
+    "edgeText":"In the digital age"
+  },
+  {
+    "parentNode":"Silent Hill 2",
+    "parentImg":"vgcover_silenthill2.jpg",
+    "childNode":"Silent Hill f",
+    "edgeText":"In 1960s Japan"
+  },
+  {
+    "parentNode":"Silent Hill 2",
+    "parentImg":"vgcover_silenthill2.jpg",
+    "childNode":"SIGNALIS",
+    "edgeText":"In space"
+  },
+  {
+    "parentNode":"Under the Skin",
+    "parentImg":"filmcover_under_skin.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Children of Time",
+    "parentImg":"book_children_of_time.jpg",
+    "childNode":"Alien Clay",
+    "edgeText":"Same author"
+  },
+  {
+    "parentNode":"Pulse",
+    "parentImg":"filmcover_pulse.webp",
+    "childNode":null,
+    "edgeText":null
+  }
+]

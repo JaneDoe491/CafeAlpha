@@ -1,0 +1,20 @@
+---
+title: ""
+toc: false
+html:
+page-layout: custom
+resources:
+  - graph.js
+  - graph-data.json
+  - ../img/
+---
+
+```{=html}
+<div id="cy"
+     style="width:100%; height:calc(100vh - 100px);">
+</div>
+
+<script src="https://unpkg.com/cytoscape/dist/cytoscape.min.js"></script>
+
+<script src="graph.js"></script>
+```
