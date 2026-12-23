@@ -18,18 +18,23 @@ resources:
      style="width:100%; height:calc(100vh - 100px);">
     </div>
 
+    <button id="panel-toggle" aria-label="Open graph controls">
+        ⚙
+    </button>
+
     <aside id="control-panel">
-        <h3>Graph controls</h3>
+        <div class="panel-header">
+            <h3>Graph controls</h3>
+            <button id="panel-close" aria-label="Close panel">✕</button>
+        </div>
 
         <label class="control-option">
-            <input type="checkbox" id="toggle-border-colors" checked>
-            Color node borders
+            <input type="checkbox" id="toggle-border-colors">
+            Color medium
         </label>
     </aside>
 
 </div>
-
-
 
 
 <script src="https://unpkg.com/cytoscape@3.30.4/dist/cytoscape.min.js"></script>

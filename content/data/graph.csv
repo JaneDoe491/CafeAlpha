@@ -1,5 +1,6 @@
 parentNode,parentImg,childNode,edgeText,Medium
 2001: A Space Odyssey,filmcover_2001_space.jpg,Outer Wilds,Cozy,Film
+A Scene at the Sea,filmcover_scene_sea.jpg,,,Film
 Alan Wake 2,vgcover_alanwake2.jpg,,,Video game
 Alien,filmcover_alien.jpg,Blade Runner,Same universe,Film
 Alien,,Alien: Isolation,Step into Ripley’s shoes,
@@ -8,6 +9,7 @@ Alien,,System Shock 2,More drum’n’bass,
 Alien,,Nemesis,As a board game,
 Alien Clay,book_alien_clay.jpg,Andor,"More planets, less astrobiology",Novel
 Alien: Isolation,vgcover_alieniso.jpg,,,Video game
+Amanchu!,manga_amanchu.jpeg,A Scene at the Sea,Quiet romance,Manga
 Andor,liveactioncover_andor.jpg,Legend of the Galactic Heroes,"Grander, less gritty",Live action series
 Andor,,The Dispossessed,More political philosophy,
 Andor,,Army of Shadows,In real life,
@@ -16,6 +18,7 @@ Angel’s Egg,filmcover_angels_egg.jpg,,,Animation
 Angel’s Egg,,The Seventh Seal,During the Black Death,
 Angel’s Egg,,Under the Skin,Aliens,
 Aria,manga_aria.jpg,Yokohama Kaidashi Kikou,Post-apocalyptic,Manga
+Aria,,Amanchu!,Same author,
 Army of Shadows,filmcover_army_shadows.jpg,,,Film
 "Babel, or The Necessity of Violence",book_babel.jpg,,,Novel
 Blade Runner,filmcover_bladerunner.jpg,Citizen Sleeper,You’re a refugee,Film
@@ -41,22 +44,33 @@ Final Fantasy VII,vgcover_ffvii.jpg,Andor,"In space, more grit",Video game
 Final Fantasy VII,,One Piece,As a pirate epic,
 Final Fantasy VII,,Clair Obscur: Expedition 33,More French,
 Final Fantasy VII,,She-Ra and the Princesses of Power,More princesses,
+Final Fantasy VII,,Perdido Street Station,Weirder,
 First Reformed,filmcover_first_reformed.jpg,Angel’s Egg,More surreal and Gothic,Film
 Ghost in the Shell,filmcover_ghostintheshell.jpg,,,Animation
 Girls’ Last Tour,manga_girlslasttour.jpeg,,,Manga
+Girls’ Last Tour,,The Wall,"In the Alps, with pets",
+Haibane Renmei,animatedcover_haibane_renmei.jpg,,,Animation
 Harakiri,filmcover_harakiri.jpg,,,Film
 Hollow Knight,vgcover_silksong.jpg,Rain World,Even less forgiving,Video game
+In the Mood for Love,filmcover_mood_love.jpg,,,Film
 Landscape in the Mist,filmcover_landscape_mist.jpg,Angel’s Egg,More surreal and Gothic,Film
 Landscape in the Mist,,Girls’ Last Tour,Cozy,
 Legend of the Galactic Heroes,animatedcover_lotgh.jpg,,,Animation
 Memories of Murder,filmcover_memories_murder.jpg,Twin Peaks,Weirder,Film
 Mulholland Drive,filmcover_mulholland.jpg,Twin Peaks,Longer,Film
+Nausicaä of the Valley of the Wind,manga_nausicaä.jpeg,,,Manga
 Nemesis,boardgamecover_nemesis.png,,,Board game
+Normal People,book_normalpeople.jpg,A Scene at the Sea,Surfer bf and fashion icon gf,Novel
+Normal People,,In the Mood for Love,In 1960s Hong Kong,
 One Piece,animatedcover_onepiece.jpg,,,Manga
+One Piece,,The Scar,Literary,
 Outer Wilds,vgcover_outerwilds.jpg,Scavengers Reign,Ecological horror,Video game
+Perdido Street Station,book_perdido.jpg,,,Novel
+Perdido Street Station,,The Scar,With pirates,
 Planetes,manga_planetes.jpg,Citizen Sleeper,As a video game,Manga
 Planetes,,Rendezvous with Rama,We’ve got visitors,
 Princess Mononoke,filmcover_princess_mononoke.jpg,Sekiro: Shadows Die Twice,You’re a shinobi,Animation
+Princess Mononoke,,Nausicaä of the Valley of the Wind,More epic,
 Pulse,filmcover_pulse.webp,,,Film
 Pulse,,Serial Experiments Lain,From a child’s perspective,
 Pulse,,The Matrix,"Less horror, more action",
@@ -76,13 +90,14 @@ Seven Samurai,filmcover_seven_samurai.jpg,Sekiro: Shadows Die Twice,More dark fa
 Seven Samurai,,The Sword of Kaigen,More fantasy,
 Seven Samurai,,Harakiri,I need more,
 She-Ra and the Princesses of Power,animatedcover_shera.jpg,,,Animation
+She-Ra and the Princesses of Power,,The Rose of Versailles,On the eve of the French revolution,
 SIGNALIS,vgcover_signalis.jpeg,,,Video game
 SIGNALIS,,Under the Skin,You’re alone in the universe,
 Silent Hill 2,vgcover_silenthill2.jpg,Silent Hill f,In 1960s Japan,Video game
 Silent Hill 2,,SIGNALIS,In space,
 Silent Hill f,vgcover_silenthillf.jpg,Pulse,In the digital age,Video game
 Stalker,filmcover_stalker.jpg,Angel’s Egg,As an anime,Film
-Stalker,,Death Stranding,You’re a delivery worker (with a baby),
+Stalker,,Death Stranding,You’re a delivery worker with a baby,
 Stalker,,S.T.A.L.K.E.R.,As a video game,
 Subnautica,vgcover_subnautica.jpg,,,Video game
 Subnautica,,Endeavor: Deep Sea,"Less horror, more science",
@@ -91,16 +106,20 @@ System Shock 2,vgcover_ss2.jpg,,,Video game
 System Shock 2,,Doom Eternal,We need bigger guns,
 Taste of Cherry,filmcover_taste_cherry.jpg,Under the Skin,Protagonist is an alien,Film
 The Dispossessed,book_dispossessed.jpg,,,Novel
-The Dispossessed,,The Left Hand of Darkness,"Same universe, more genders",
+The Dispossessed,,The Left Hand of Darkness,"Same universe, androgynous",
 The Left Hand of Darkness,book_left_hand.jpg,,,Novel
 The Matrix,filmcover_matrix.jpg,,,Film
 The Matrix,,Ghost in the Shell,More contemplative,
 The Old King’s Crown,boardgamecover_oldking.webp,,,Board game
+The Rose of Versailles,animatedcover_rose_versailles.jpg,,,Animation
+The Scar,book_the_scar.jpg,,,Novel
 The Seventh Seal,filmcover_seventh_seal.jpg,,,Film
 The Sword of Kaigen,book_sword_kaigen.png,,,Novel
+The Wall,book_haushofer_wand.jpg,,,Novel
 Twin Peaks,liveactioncover_twin_peaks.jpg,Silent Hill 2,More fog,Live action series
 Twin Peaks,,Alan Wake 2,More Sam Lake,
 Twin Peaks,,Silent Hill f,More fog (in Japan),
 Under the Skin,filmcover_under_skin.jpg,,,Film
 Under the Skin,,Mulholland Drive,In Los Angeles,
 Yokohama Kaidashi Kikou,manga_ykk.jpeg,Girls’ Last Tour,Snowy,Manga
+Yokohama Kaidashi Kikou,,Haibane Renmei,Afterlife,

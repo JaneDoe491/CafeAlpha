@@ -168,6 +168,22 @@ function initializeGraph(elements) {
 
 }
 
+// Panel
+
+const panel = document.getElementById('control-panel');
+const openButton = document.getElementById('panel-toggle');
+const closeButton = document.getElementById('panel-close');
+
+openButton.addEventListener('click', () => {
+    panel.classList.add('open');
+});
+
+closeButton.addEventListener('click', () => {
+    panel.classList.remove('open');
+});
+
+// Border colors
+
 const borderToggle = document.getElementById(
     'toggle-border-colors'
 );
@@ -193,13 +209,16 @@ function updateBorderColors(enabled) {
 function getBorderColor(node) {
 
     const type = node.data('medium');
-    console.log(node)
 
     const colors = {
-        Animation: '#2196F3',
-        Film: '#4CAF50',
-        Manga: '#FF9800',
-        Novel: '#9C27B0'
+        Animation: '#4269d0', 
+        Film: '#efb118',
+        Manga: '#ff725c',
+        Novel: '#6cc5b0',
+        Board_game: '#3ca951',
+        Video_game: '#ff8ab7',
+        Live_action_series: '#a463f2'
+        //  #97bbf5, #9c6b4e, #9498a0
     };
 
     return colors[type] || '#888888';
