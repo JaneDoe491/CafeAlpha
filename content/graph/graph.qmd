@@ -3,6 +3,7 @@ title: ""
 toc: false
 html:
 page-layout: custom
+css: graph.css
 resources:
   - graph.js
   - graph-data.json
@@ -11,9 +12,25 @@ resources:
 ---
 
 ```{=html}
-<div id="cy"
+<div class="graph-layout">
+
+    <div id="cy"
      style="width:100%; height:calc(100vh - 100px);">
+    </div>
+
+    <aside id="control-panel">
+        <h3>Graph controls</h3>
+
+        <label class="control-option">
+            <input type="checkbox" id="toggle-border-colors" checked>
+            Color node borders
+        </label>
+    </aside>
+
 </div>
+
+
+
 
 <script src="https://unpkg.com/cytoscape@3.30.4/dist/cytoscape.min.js"></script>
 <script src="https://unpkg.com/layout-base@2.0.1/layout-base.js"></script>

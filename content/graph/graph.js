@@ -78,7 +78,8 @@ Promise.all([
       nodes.set(r.parentNode, {
         data: {
           id: r.parentNode,
-          image: r.parentImg
+          image: r.parentImg,
+          medium: r.Medium
         }
       });
 
@@ -162,4 +163,48 @@ function initializeGraph(elements) {
     cy.zoom(1)
     cy.pan({x: -520, y: -630})
 
+    // Initial state
+    updateBorderColors(borderToggle.checked);
+
 }
+
+const borderToggle = document.getElementById(
+    'toggle-border-colors'
+);
+
+function updateBorderColors(enabled) {
+
+    if (enabled) {
+        cy.nodes().forEach(node => {
+            const color = getBorderColor(node);
+
+            node.style({
+                'border-color': color,
+                'border-width': 3
+            });
+        });
+    } else {
+        cy.nodes().style({
+            'border-width': 0
+        });
+    }
+}
+
+function getBorderColor(node) {
+
+    const type = node.data('medium');
+    console.log(node)
+
+    const colors = {
+        Animation: '#2196F3',
+        Film: '#4CAF50',
+        Manga: '#FF9800',
+        Novel: '#9C27B0'
+    };
+
+    return colors[type] || '#888888';
+}
+
+borderToggle.addEventListener('change', event => {
+    updateBorderColors(event.target.checked);
+});
