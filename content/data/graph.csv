@@ -1,30 +1,106 @@
 parentNode,parentImg,childNode,edgeText
+2001: A Space Odyssey,filmcover_2001_space.jpg,Outer Wilds,Cozy
+Alan Wake 2,vgcover_alanwake2.jpg,,
+Alien,filmcover_alien.jpg,Blade Runner,Same universe
+Alien,,Alien: Isolation,Step into Ripley’s shoes
+Alien,,SIGNALIS,Lesbians
+Alien,,System Shock 2,More drum’n’bass
+Alien,,Nemesis,As a board game
+Alien Clay,book_alien_clay.jpg,Andor,"More planets, less astrobiology"
+Alien: Isolation,vgcover_alieniso.jpg,,
+Andor,liveactioncover_andor.jpg,Legend of the Galactic Heroes,"Grander, less gritty"
+Andor,,The Dispossessed,More political philosophy
+Andor,,Army of Shadows,In real life
+Andor,,"Babel, or The Necessity of Violence",Dark academia
+Angel’s Egg,filmcover_angels_egg.jpg,,
+Angel’s Egg,,The Seventh Seal,During the Black Death
+Angel’s Egg,,Under the Skin,Aliens
+Aria,manga_aria.jpg,Yokohama Kaidashi Kikou,Post-apocalyptic
+Army of Shadows,filmcover_army_shadows.jpg,,
+"Babel, or The Necessity of Violence",book_babel.jpg,,
+Blade Runner,filmcover_bladerunner.jpg,Citizen Sleeper,You’re a refugee
+Bloodborne,vgcover_bloodborne.jpg,,
+Bloodborne,,Angel’s Egg,"Less action, more theology"
+Children of Time,book_children_of_time.jpg,Alien Clay,Same author
+Citizen Sleeper,vgcover_citizensleeper.jpeg,Scavengers Reign,Ecological horror
+Citizen Sleeper,,SIGNALIS,Psychological horror
+Citizen Sleeper,,Andor,Organize and fight back
+Citizen Sleeper,,Cowboy Bebop,As a Space Western
+Clair Obscur: Expedition 33,vgcover_clair.jpeg,,
+Cowboy Bebop,animatedcover_cowboy_bebop.jpg,,
+Dark Souls,vgcover_darksouls.jpg,Hollow Knight,Kingdom of Bugs
+Dark Souls,,Elden Ring,More epic
+Dark Souls,,Bloodborne,More Gothic and Lovecraftian
+Dark Souls,,Sekiro: Shadows Die Twice,In Feudal Japan
+Death Stranding,vgcover_ds2.jpg,,
+Doom Eternal,vgcover_doometernal.jpg,,
+Elden Ring,vgcover_eldenring.jpg,,
+Elden Ring,,The Old King’s Crown,As a board game
+Endeavor: Deep Sea,boardgamecover_endeavor.webp,,
+Final Fantasy VII,vgcover_ffvii.jpg,Andor,"In space, more grit"
+Final Fantasy VII,,One Piece,As a pirate epic
+Final Fantasy VII,,Clair Obscur: Expedition 33,More French
+Final Fantasy VII,,She-Ra and the Princesses of Power,More princesses
+First Reformed,filmcover_first_reformed.jpg,Angel’s Egg,More surreal and Gothic
+Ghost in the Shell,filmcover_ghostintheshell.jpg,,
+Girls’ Last Tour,manga_girlslasttour.jpeg,,
+Harakiri,filmcover_harakiri.jpg,,
+Hollow Knight,vgcover_silksong.jpg,Rain World,Even less forgiving
+Landscape in the Mist,filmcover_landscape_mist.jpg,Angel’s Egg,More surreal and Gothic
+Landscape in the Mist,,Girls’ Last Tour,Cozy
+Legend of the Galactic Heroes,animatedcover_lotgh.jpg,,
+Memories of Murder,filmcover_memories_murder.jpg,Twin Peaks,Weirder
+Mulholland Drive,filmcover_mulholland.jpg,Twin Peaks,Longer
+Nemesis,boardgamecover_nemesis.png,,
+One Piece,animatedcover_onepiece.jpg,,
+Outer Wilds,vgcover_outerwilds.jpg,Scavengers Reign,Ecological horror
+Planetes,manga_planetes.jpg,Citizen Sleeper,As a video game
+Planetes,,Rendezvous with Rama,We’ve got visitors
+Princess Mononoke,filmcover_princess_mononoke.jpg,Sekiro: Shadows Die Twice,You’re a shinobi
+Pulse,filmcover_pulse.webp,,
+Pulse,,Serial Experiments Lain,From a child’s perspective
+Pulse,,The Matrix,"Less horror, more action"
+Rain World,vgcover_rainworld.jpg,,
+Rendezvous with Rama,book_rendezvous_rama.jpeg,,
+Rendezvous with Rama,,2001: A Space Odyssey,Same author
+S.T.A.L.K.E.R.,vgcover_stalker.jpg,,
 Scavengers Reign,animatedcover_scavengersreign.jpg,Rain World,Full Xenofiction
 Scavengers Reign,,Alien Clay,Prison escape
 Scavengers Reign,,Children of Time,Needs more spiders
 Scavengers Reign,,Subnautica,Underwater
-Rain World,vgcover_rainworld.jpg,,
-Hollow Knight,vgcover_silksong.jpg,Rain World,Even less forgiving
-Alien Clay,book_alien_clay.jpg,,
-Citizen Sleeper,vgcover_citizensleeper.jpeg,Scavengers Reign,Ecological horror
-Citizen Sleeper,,SIGNALIS,Psychological horror
-Subnautica,vgcover_subnautica.jpg,,
+Sekiro: Shadows Die Twice,vgcover_sekiro.jpg,,
+Sekiro: Shadows Die Twice,,The Sword of Kaigen,Add family drama
+Serial Experiments Lain,animatedcover_lain.jpg,,
+SETI: Search for Extraterrestrial Intelligence,boardgamecover_seti.jpg,Rendezvous with Rama,They are coming
+Seven Samurai,filmcover_seven_samurai.jpg,Sekiro: Shadows Die Twice,More dark fantasy
+Seven Samurai,,The Sword of Kaigen,More fantasy
+Seven Samurai,,Harakiri,I need more
+She-Ra and the Princesses of Power,animatedcover_shera.jpg,,
 SIGNALIS,vgcover_signalis.jpeg,,
 SIGNALIS,,Under the Skin,You’re alone in the universe
-Outer Wilds,vgcover_outerwilds.jpg,Scavengers Reign,Ecological horror
-2001: A Space Odyssey,filmcover_2001_space.jpg,Outer Wilds,Cozy
-Blade Runner,filmcover_bladerunner.jpg,Citizen Sleeper,You’re a refugee
-Alien,filmcover_alien.jpg,Blade Runner,Same universe
-Alien,,Alien: Isolation,Step into Ripley’s shoes
-Alien,,SIGNALIS,Lesbians
-Alien: Isolation,vgcover_alieniso.jpg,,
-Planetes,manga_planetes.jpg,Citizen Sleeper,As a video game
-Planetes,,Rendezvous with Rama,We’ve got visitors
-Rendezvous with Rama,book_rendezvous_rama.jpeg,,
-Rendezvous with Rama,,2001: A Space Odyssey,Same author
-Silent Hill f,vgcover_silenthillf.jpg,Pulse,In the digital age
 Silent Hill 2,vgcover_silenthill2.jpg,Silent Hill f,In 1960s Japan
 Silent Hill 2,,SIGNALIS,In space
+Silent Hill f,vgcover_silenthillf.jpg,Pulse,In the digital age
+Stalker,filmcover_stalker.jpg,Angel’s Egg,As an anime
+Stalker,,Death Stranding,You’re a delivery worker (with a baby)
+Stalker,,S.T.A.L.K.E.R.,As a video game
+Subnautica,vgcover_subnautica.jpg,,
+Subnautica,,Endeavor: Deep Sea,"Less horror, more science"
+Subnautica,,Outer Wilds,Stuck in a cosmic time loop
+System Shock 2,vgcover_ss2.jpg,,
+System Shock 2,,Doom Eternal,We need bigger guns
+Taste of Cherry,filmcover_taste_cherry.jpg,Under the Skin,Protagonist is an alien
+The Dispossessed,book_dispossessed.jpg,,
+The Dispossessed,,The Left Hand of Darkness,"Same universe, more genders"
+The Left Hand of Darkness,book_left_hand.jpg,,
+The Matrix,filmcover_matrix.jpg,,
+The Matrix,,Ghost in the Shell,More contemplative
+The Old King’s Crown,boardgamecover_oldking.webp,,
+The Seventh Seal,filmcover_seventh_seal.jpg,,
+The Sword of Kaigen,book_sword_kaigen.png,,
+Twin Peaks,liveactioncover_twin_peaks.jpg,Silent Hill 2,More fog
+Twin Peaks,,Alan Wake 2,More Sam Lake
+Twin Peaks,,Silent Hill f,More fog (in Japan)
 Under the Skin,filmcover_under_skin.jpg,,
-Children of Time,book_children_of_time.jpg,Alien Clay,Same author
-Pulse,filmcover_pulse.webp,,
+Under the Skin,,Mulholland Drive,In Los Angeles
+Yokohama Kaidashi Kikou,manga_ykk.jpeg,Girls’ Last Tour,Snowy

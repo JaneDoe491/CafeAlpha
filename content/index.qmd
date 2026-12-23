@@ -12,7 +12,7 @@ listing:
     fields: [image, title, description]
 ---
 
-Welcome to Café Alpha! This is a personal site for me to make some cool lists. In the [Library](#sec-lib) you can find my favorite books, albums, films, and more. Feel free to browse the various sections and discover some new favorites! A graph connecting different works can be found [here](graph.qmd)!
+Welcome to Café Alpha! This is a personal site for me to make some cool lists. In the [Library](#sec-lib) you can find my favorite books, albums, films, and more. A flow chart connecting different works can be found [here](graph/graph.qmd). Feel free to browse the various sections and discover some new favorites!
 
 
 ## Library {#sec-lib}

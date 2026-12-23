@@ -6,6 +6,7 @@ page-layout: custom
 resources:
   - graph.js
   - graph-data.json
+  - graph-saved-positions.json
   - ../img/
 ---
 
@@ -14,7 +15,10 @@ resources:
      style="width:100%; height:calc(100vh - 100px);">
 </div>
 
-<script src="https://unpkg.com/cytoscape/dist/cytoscape.min.js"></script>
+<script src="https://unpkg.com/cytoscape@3.30.4/dist/cytoscape.min.js"></script>
+<script src="https://unpkg.com/layout-base@2.0.1/layout-base.js"></script>
+<script src="https://unpkg.com/cose-base@2.2.0/cose-base.js"></script>
+<script src="https://unpkg.com/cytoscape-fcose@2.2.0/cytoscape-fcose.js"></script>
 
 <script src="graph.js"></script>
 ```

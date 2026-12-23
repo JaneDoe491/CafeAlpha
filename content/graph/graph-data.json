@@ -1,5 +1,383 @@
 [
   {
+    "parentNode":"2001: A Space Odyssey",
+    "parentImg":"filmcover_2001_space.jpg",
+    "childNode":"Outer Wilds",
+    "edgeText":"Cozy"
+  },
+  {
+    "parentNode":"Alan Wake 2",
+    "parentImg":"vgcover_alanwake2.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Alien",
+    "parentImg":"filmcover_alien.jpg",
+    "childNode":"Blade Runner",
+    "edgeText":"Same universe"
+  },
+  {
+    "parentNode":"Alien",
+    "parentImg":"filmcover_alien.jpg",
+    "childNode":"Alien: Isolation",
+    "edgeText":"Step into Ripley’s shoes"
+  },
+  {
+    "parentNode":"Alien",
+    "parentImg":"filmcover_alien.jpg",
+    "childNode":"SIGNALIS",
+    "edgeText":"Lesbians"
+  },
+  {
+    "parentNode":"Alien",
+    "parentImg":"filmcover_alien.jpg",
+    "childNode":"System Shock 2",
+    "edgeText":"More drum’n’bass"
+  },
+  {
+    "parentNode":"Alien",
+    "parentImg":"filmcover_alien.jpg",
+    "childNode":"Nemesis",
+    "edgeText":"As a board game"
+  },
+  {
+    "parentNode":"Alien Clay",
+    "parentImg":"book_alien_clay.jpg",
+    "childNode":"Andor",
+    "edgeText":"More planets, less astrobiology"
+  },
+  {
+    "parentNode":"Alien: Isolation",
+    "parentImg":"vgcover_alieniso.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Andor",
+    "parentImg":"liveactioncover_andor.jpg",
+    "childNode":"Legend of the Galactic Heroes",
+    "edgeText":"Grander, less gritty"
+  },
+  {
+    "parentNode":"Andor",
+    "parentImg":"liveactioncover_andor.jpg",
+    "childNode":"The Dispossessed",
+    "edgeText":"More political philosophy"
+  },
+  {
+    "parentNode":"Andor",
+    "parentImg":"liveactioncover_andor.jpg",
+    "childNode":"Army of Shadows",
+    "edgeText":"In real life"
+  },
+  {
+    "parentNode":"Andor",
+    "parentImg":"liveactioncover_andor.jpg",
+    "childNode":"Babel, or The Necessity of Violence",
+    "edgeText":"Dark academia"
+  },
+  {
+    "parentNode":"Angel’s Egg",
+    "parentImg":"filmcover_angels_egg.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Angel’s Egg",
+    "parentImg":"filmcover_angels_egg.jpg",
+    "childNode":"The Seventh Seal",
+    "edgeText":"During the Black Death"
+  },
+  {
+    "parentNode":"Angel’s Egg",
+    "parentImg":"filmcover_angels_egg.jpg",
+    "childNode":"Under the Skin",
+    "edgeText":"Aliens"
+  },
+  {
+    "parentNode":"Aria",
+    "parentImg":"manga_aria.jpg",
+    "childNode":"Yokohama Kaidashi Kikou",
+    "edgeText":"Post-apocalyptic"
+  },
+  {
+    "parentNode":"Army of Shadows",
+    "parentImg":"filmcover_army_shadows.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Babel, or The Necessity of Violence",
+    "parentImg":"book_babel.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Blade Runner",
+    "parentImg":"filmcover_bladerunner.jpg",
+    "childNode":"Citizen Sleeper",
+    "edgeText":"You’re a refugee"
+  },
+  {
+    "parentNode":"Bloodborne",
+    "parentImg":"vgcover_bloodborne.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Bloodborne",
+    "parentImg":"vgcover_bloodborne.jpg",
+    "childNode":"Angel’s Egg",
+    "edgeText":"Less action, more theology"
+  },
+  {
+    "parentNode":"Children of Time",
+    "parentImg":"book_children_of_time.jpg",
+    "childNode":"Alien Clay",
+    "edgeText":"Same author"
+  },
+  {
+    "parentNode":"Citizen Sleeper",
+    "parentImg":"vgcover_citizensleeper.jpeg",
+    "childNode":"Scavengers Reign",
+    "edgeText":"Ecological horror"
+  },
+  {
+    "parentNode":"Citizen Sleeper",
+    "parentImg":"vgcover_citizensleeper.jpeg",
+    "childNode":"SIGNALIS",
+    "edgeText":"Psychological horror"
+  },
+  {
+    "parentNode":"Citizen Sleeper",
+    "parentImg":"vgcover_citizensleeper.jpeg",
+    "childNode":"Andor",
+    "edgeText":"Organize and fight back"
+  },
+  {
+    "parentNode":"Citizen Sleeper",
+    "parentImg":"vgcover_citizensleeper.jpeg",
+    "childNode":"Cowboy Bebop",
+    "edgeText":"As a Space Western"
+  },
+  {
+    "parentNode":"Clair Obscur: Expedition 33",
+    "parentImg":"vgcover_clair.jpeg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Cowboy Bebop",
+    "parentImg":"animatedcover_cowboy_bebop.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Dark Souls",
+    "parentImg":"vgcover_darksouls.jpg",
+    "childNode":"Hollow Knight",
+    "edgeText":"Kingdom of Bugs"
+  },
+  {
+    "parentNode":"Dark Souls",
+    "parentImg":"vgcover_darksouls.jpg",
+    "childNode":"Elden Ring",
+    "edgeText":"More epic"
+  },
+  {
+    "parentNode":"Dark Souls",
+    "parentImg":"vgcover_darksouls.jpg",
+    "childNode":"Bloodborne",
+    "edgeText":"More Gothic and Lovecraftian"
+  },
+  {
+    "parentNode":"Dark Souls",
+    "parentImg":"vgcover_darksouls.jpg",
+    "childNode":"Sekiro: Shadows Die Twice",
+    "edgeText":"In Feudal Japan"
+  },
+  {
+    "parentNode":"Death Stranding",
+    "parentImg":"vgcover_ds2.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Doom Eternal",
+    "parentImg":"vgcover_doometernal.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Elden Ring",
+    "parentImg":"vgcover_eldenring.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Elden Ring",
+    "parentImg":"vgcover_eldenring.jpg",
+    "childNode":"The Old King’s Crown",
+    "edgeText":"As a board game"
+  },
+  {
+    "parentNode":"Endeavor: Deep Sea",
+    "parentImg":"boardgamecover_endeavor.webp",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Final Fantasy VII",
+    "parentImg":"vgcover_ffvii.jpg",
+    "childNode":"Andor",
+    "edgeText":"In space, more grit"
+  },
+  {
+    "parentNode":"Final Fantasy VII",
+    "parentImg":"vgcover_ffvii.jpg",
+    "childNode":"One Piece",
+    "edgeText":"As a pirate epic"
+  },
+  {
+    "parentNode":"Final Fantasy VII",
+    "parentImg":"vgcover_ffvii.jpg",
+    "childNode":"Clair Obscur: Expedition 33",
+    "edgeText":"More French"
+  },
+  {
+    "parentNode":"Final Fantasy VII",
+    "parentImg":"vgcover_ffvii.jpg",
+    "childNode":"She-Ra and the Princesses of Power",
+    "edgeText":"More princesses"
+  },
+  {
+    "parentNode":"First Reformed",
+    "parentImg":"filmcover_first_reformed.jpg",
+    "childNode":"Angel’s Egg",
+    "edgeText":"More surreal and Gothic"
+  },
+  {
+    "parentNode":"Ghost in the Shell",
+    "parentImg":"filmcover_ghostintheshell.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Girls’ Last Tour",
+    "parentImg":"manga_girlslasttour.jpeg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Hollow Knight",
+    "parentImg":"vgcover_silksong.jpg",
+    "childNode":"Rain World",
+    "edgeText":"Even less forgiving"
+  },
+  {
+    "parentNode":"Landscape in the Mist",
+    "parentImg":"filmcover_landscape_mist.jpg",
+    "childNode":"Angel’s Egg",
+    "edgeText":"More surreal and Gothic"
+  },
+  {
+    "parentNode":"Landscape in the Mist",
+    "parentImg":"filmcover_landscape_mist.jpg",
+    "childNode":"Girls’ Last Tour",
+    "edgeText":"Cozy"
+  },
+  {
+    "parentNode":"Legend of the Galactic Heroes",
+    "parentImg":"animatedcover_lotgh.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Mulholland Drive",
+    "parentImg":"filmcover_mulholland.jpg",
+    "childNode":"Twin Peaks",
+    "edgeText":"Longer"
+  },
+  {
+    "parentNode":"Nemesis",
+    "parentImg":"boardgamecover_nemesis.png",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"One Piece",
+    "parentImg":"animatedcover_onepiece.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Outer Wilds",
+    "parentImg":"vgcover_outerwilds.jpg",
+    "childNode":"Scavengers Reign",
+    "edgeText":"Ecological horror"
+  },
+  {
+    "parentNode":"Planetes",
+    "parentImg":"manga_planetes.jpg",
+    "childNode":"Citizen Sleeper",
+    "edgeText":"As a video game"
+  },
+  {
+    "parentNode":"Planetes",
+    "parentImg":"manga_planetes.jpg",
+    "childNode":"Rendezvous with Rama",
+    "edgeText":"We’ve got visitors"
+  },
+  {
+    "parentNode":"Princess Mononoke",
+    "parentImg":"filmcover_princess_mononoke.jpg",
+    "childNode":"Sekiro: Shadows Die Twice",
+    "edgeText":"You’re a shinobi"
+  },
+  {
+    "parentNode":"Pulse",
+    "parentImg":"filmcover_pulse.webp",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Pulse",
+    "parentImg":"filmcover_pulse.webp",
+    "childNode":"Serial Experiments Lain",
+    "edgeText":"From a child’s perspective"
+  },
+  {
+    "parentNode":"Pulse",
+    "parentImg":"filmcover_pulse.webp",
+    "childNode":"The Matrix",
+    "edgeText":"Less horror, more action"
+  },
+  {
+    "parentNode":"Rain World",
+    "parentImg":"vgcover_rainworld.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Rendezvous with Rama",
+    "parentImg":"book_rendezvous_rama.jpeg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Rendezvous with Rama",
+    "parentImg":"book_rendezvous_rama.jpeg",
+    "childNode":"2001: A Space Odyssey",
+    "edgeText":"Same author"
+  },
+  {
+    "parentNode":"S.T.A.L.K.E.R.",
+    "parentImg":"vgcover_stalker.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
     "parentNode":"Scavengers Reign",
     "parentImg":"animatedcover_scavengersreign.jpg",
     "childNode":"Rain World",
@@ -24,38 +402,38 @@
     "edgeText":"Underwater"
   },
   {
-    "parentNode":"Rain World",
-    "parentImg":"vgcover_rainworld.jpg",
+    "parentNode":"Sekiro: Shadows Die Twice",
+    "parentImg":"vgcover_sekiro.jpg",
     "childNode":null,
     "edgeText":null
   },
   {
-    "parentNode":"Hollow Knight",
-    "parentImg":"vgcover_silksong.jpg",
-    "childNode":"Rain World",
-    "edgeText":"Even less forgiving"
-  },
-  {
-    "parentNode":"Alien Clay",
-    "parentImg":"book_alien_clay.jpg",
+    "parentNode":"Serial Experiments Lain",
+    "parentImg":"animatedcover_lain.jpg",
     "childNode":null,
     "edgeText":null
   },
   {
-    "parentNode":"Citizen Sleeper",
-    "parentImg":"vgcover_citizensleeper.jpeg",
-    "childNode":"Scavengers Reign",
-    "edgeText":"Ecological horror"
+    "parentNode":"SETI: Search for Extraterrestrial Intelligence",
+    "parentImg":"boardgamecover_seti.jpg",
+    "childNode":"Rendezvous with Rama",
+    "edgeText":"They are coming"
   },
   {
-    "parentNode":"Citizen Sleeper",
-    "parentImg":"vgcover_citizensleeper.jpeg",
-    "childNode":"SIGNALIS",
-    "edgeText":"Psychological horror"
+    "parentNode":"Seven Samurai",
+    "parentImg":"filmcover_seven_samurai.jpg",
+    "childNode":"Sekiro: Shadows Die Twice",
+    "edgeText":"More dark fantasy"
   },
   {
-    "parentNode":"Subnautica",
-    "parentImg":"vgcover_subnautica.jpg",
+    "parentNode":"Seven Samurai",
+    "parentImg":"filmcover_seven_samurai.jpg",
+    "childNode":"The Sword of Kaigen",
+    "edgeText":"More fantasy"
+  },
+  {
+    "parentNode":"She-Ra and the Princesses of Power",
+    "parentImg":"animatedcover_shera.jpg",
     "childNode":null,
     "edgeText":null
   },
@@ -72,78 +450,6 @@
     "edgeText":"You’re alone in the universe"
   },
   {
-    "parentNode":"Outer Wilds",
-    "parentImg":"vgcover_outerwilds.jpg",
-    "childNode":"Scavengers Reign",
-    "edgeText":"Ecological horror"
-  },
-  {
-    "parentNode":"2001: A Space Odyssey",
-    "parentImg":"filmcover_2001_space.jpg",
-    "childNode":"Outer Wilds",
-    "edgeText":"Cozy"
-  },
-  {
-    "parentNode":"Blade Runner",
-    "parentImg":"filmcover_bladerunner.jpg",
-    "childNode":"Citizen Sleeper",
-    "edgeText":"You’re a refugee"
-  },
-  {
-    "parentNode":"Alien",
-    "parentImg":"filmcover_alien.jpg",
-    "childNode":"Blade Runner",
-    "edgeText":"Same universe"
-  },
-  {
-    "parentNode":"Alien",
-    "parentImg":"filmcover_alien.jpg",
-    "childNode":"Alien: Isolation",
-    "edgeText":"Step into Ripley’s shoes"
-  },
-  {
-    "parentNode":"Alien",
-    "parentImg":"filmcover_alien.jpg",
-    "childNode":"SIGNALIS",
-    "edgeText":"Lesbians"
-  },
-  {
-    "parentNode":"Alien: Isolation",
-    "parentImg":"vgcover_alieniso.jpg",
-    "childNode":null,
-    "edgeText":null
-  },
-  {
-    "parentNode":"Planetes",
-    "parentImg":"manga_planetes.jpg",
-    "childNode":"Citizen Sleeper",
-    "edgeText":"As a video game"
-  },
-  {
-    "parentNode":"Planetes",
-    "parentImg":"manga_planetes.jpg",
-    "childNode":"Rendezvous with Rama",
-    "edgeText":"We’ve got visitors"
-  },
-  {
-    "parentNode":"Rendezvous with Rama",
-    "parentImg":"book_rendezvous_rama.jpeg",
-    "childNode":null,
-    "edgeText":null
-  },
-  {
-    "parentNode":"Rendezvous with Rama",
-    "parentImg":"book_rendezvous_rama.jpeg",
-    "childNode":"2001: A Space Odyssey",
-    "edgeText":"Same author"
-  },
-  {
-    "parentNode":"Silent Hill f",
-    "parentImg":"vgcover_silenthillf.jpg",
-    "childNode":"Pulse",
-    "edgeText":"In the digital age"
-  },
-  {
     "parentNode":"Silent Hill 2",
     "parentImg":"vgcover_silenthill2.jpg",
     "childNode":"Silent Hill f",
@@ -156,21 +462,147 @@
     "edgeText":"In space"
   },
   {
+    "parentNode":"Silent Hill f",
+    "parentImg":"vgcover_silenthillf.jpg",
+    "childNode":"Pulse",
+    "edgeText":"In the digital age"
+  },
+  {
+    "parentNode":"Stalker",
+    "parentImg":"filmcover_stalker.jpg",
+    "childNode":"Angel’s Egg",
+    "edgeText":"As an anime"
+  },
+  {
+    "parentNode":"Stalker",
+    "parentImg":"filmcover_stalker.jpg",
+    "childNode":"Death Stranding",
+    "edgeText":"You’re a delivery worker (with a baby)"
+  },
+  {
+    "parentNode":"Stalker",
+    "parentImg":"filmcover_stalker.jpg",
+    "childNode":"S.T.A.L.K.E.R.",
+    "edgeText":"As a video game"
+  },
+  {
+    "parentNode":"Subnautica",
+    "parentImg":"vgcover_subnautica.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Subnautica",
+    "parentImg":"vgcover_subnautica.jpg",
+    "childNode":"Endeavor: Deep Sea",
+    "edgeText":"Less horror, more science"
+  },
+  {
+    "parentNode":"System Shock 2",
+    "parentImg":"vgcover_ss2.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"System Shock 2",
+    "parentImg":"vgcover_ss2.jpg",
+    "childNode":"Doom Eternal",
+    "edgeText":"We need bigger guns"
+  },
+  {
+    "parentNode":"Taste of Cherry",
+    "parentImg":"filmcover_taste_cherry.jpg",
+    "childNode":"Under the Skin",
+    "edgeText":"Protagonist is an alien"
+  },
+  {
+    "parentNode":"The Dispossessed",
+    "parentImg":"book_dispossessed.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"The Dispossessed",
+    "parentImg":"book_dispossessed.jpg",
+    "childNode":"The Left Hand of Darkness",
+    "edgeText":"Same universe, more genders"
+  },
+  {
+    "parentNode":"The Left Hand of Darkness",
+    "parentImg":"book_left_hand.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"The Matrix",
+    "parentImg":"filmcover_matrix.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"The Matrix",
+    "parentImg":"filmcover_matrix.jpg",
+    "childNode":"Ghost in the Shell",
+    "edgeText":"More contemplative"
+  },
+  {
+    "parentNode":"The Old King’s Crown",
+    "parentImg":"boardgamecover_oldking.webp",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"The Seventh Seal",
+    "parentImg":"filmcover_seventh_seal.jpg",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"The Sword of Kaigen",
+    "parentImg":"book_sword_kaigen.png",
+    "childNode":null,
+    "edgeText":null
+  },
+  {
+    "parentNode":"Twin Peaks",
+    "parentImg":"liveactioncover_twin_peaks.jpg",
+    "childNode":"Silent Hill 2",
+    "edgeText":"More fog"
+  },
+  {
+    "parentNode":"Twin Peaks",
+    "parentImg":"liveactioncover_twin_peaks.jpg",
+    "childNode":"Alan Wake 2",
+    "edgeText":"More Sam Lake"
+  },
+  {
+    "parentNode":"Twin Peaks",
+    "parentImg":"liveactioncover_twin_peaks.jpg",
+    "childNode":"Silent Hill f",
+    "edgeText":"More fog (in Japan)"
+  },
+  {
     "parentNode":"Under the Skin",
     "parentImg":"filmcover_under_skin.jpg",
     "childNode":null,
     "edgeText":null
   },
   {
-    "parentNode":"Children of Time",
-    "parentImg":"book_children_of_time.jpg",
-    "childNode":"Alien Clay",
-    "edgeText":"Same author"
+    "parentNode":"Under the Skin",
+    "parentImg":"filmcover_under_skin.jpg",
+    "childNode":"Mulholland Drive",
+    "edgeText":"In Los Angeles"
   },
   {
-    "parentNode":"Pulse",
-    "parentImg":"filmcover_pulse.webp",
-    "childNode":null,
-    "edgeText":null
+    "parentNode":"Yokohama Kaidashi Kikou",
+    "parentImg":"manga_ykk.jpeg",
+    "childNode":"Girls’ Last Tour",
+    "edgeText":"Snowy"
+  },
+  {
+    "parentNode":"Memories of Murder",
+    "parentImg":"filmcover_memories_murder.jpg",
+    "childNode":"Twin Peaks",
+    "edgeText":"Weirder"
   }
 ]
