@@ -24,9 +24,8 @@ let style = [
         "background-image": "data(image)",
         "background-fit": "contain",
         "background-opacity": 0,
-        "width": 100,
-        "height": 100,
-
+        width: 66,
+        height: 100,
         "label": "data(id)",
         "text-valign": "bottom",
         "font-size": 12,
@@ -37,6 +36,33 @@ let style = [
         "text-background-padding": 4,
         "text-background-shape": "rectangle",
         "text-margin-y": 12
+      }
+    },
+    {
+      selector: 'node[medium = "Music_album"], [medium = "Board_game"]',
+      style: { height: 80, width: 80 }
+    },
+    {
+      selector: 'node[medium = "Video_game"]',
+      style: { height: 100, width: 75 }
+    },
+    {
+      selector: ':parent',
+      style: {
+        'shape': 'round-rectangle',
+        'background-color': '#93c5fd',
+        'background-opacity': 0.4,
+        "background-image": null,
+        'padding': 40,
+        'label': 'data(label)',
+        'color': '#1d7a39',
+        'font-size': 16,
+        'font-weight': 'bold',
+        'text-valign': 'top',
+        'text-halign': 'center',
+        'text-margin-y': 30,
+        "text-background-opacity": 0,
+        'z-index': 0
       }
     },
     {
@@ -75,11 +101,22 @@ Promise.all([
         r.parentImg = new URL(r.parentImg, imageBase).href;
       }
 
+      // Create group only once
+      if (!nodes.has(r.Group) && r.Group != null) {
+        nodes.set(r.Group, {
+          data: {
+            id: "Group:" + r.Group,
+            label: r.Group
+          }
+        });
+      }
+
       nodes.set(r.parentNode, {
         data: {
           id: r.parentNode,
           image: r.parentImg,
-          medium: r.Medium
+          medium: r.Medium,
+          parent: "Group:" + r.Group
         }
       });
 
@@ -217,8 +254,8 @@ function getBorderColor(node) {
         Novel: '#6cc5b0',
         Board_game: '#3ca951',
         Video_game: '#ff8ab7',
-        Live_action_series: '#a463f2'
-        //  #97bbf5, #9c6b4e, #9498a0
+        Live_action_series: '#a463f2',
+        Music_album: '#97bbf5' // #9c6b4e, #9498a0
     };
 
     return colors[type] || '#888888';
