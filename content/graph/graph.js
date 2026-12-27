@@ -26,9 +26,10 @@ let style = [
         "background-opacity": 0,
         width: 66,
         height: 100,
-        "label": "data(id)",
+        "label": "data(label)",
+        'text-wrap': 'wrap',
         "text-valign": "bottom",
-        "font-size": 12,
+        "font-size": 11,
 
         // White background behind node label
         "text-background-color": "#ffffff",
@@ -70,14 +71,22 @@ let style = [
       style: {
         "curve-style": "bezier",
         "target-arrow-shape": "triangle",
+        'source-arrow-shape': 'none',
         "target-arrow-color": "#888",
         "line-color": "#888",
         "width": 2,
+        'text-wrap': 'wrap',
         "label": "data(label)",
         "font-size": 10,
         "text-background-color": "#ffffff",
         "text-background-opacity": 1,
         "text-background-padding": 3
+      }
+    },
+    {
+      selector: 'edge[?isBidirectional]',
+      style: {
+        'source-arrow-shape': 'triangle'
       }
     }
   ];
@@ -111,11 +120,12 @@ Promise.all([
         });
       }
 
-      nodes.set(r.parentNode, {
-        data: {
-          id: r.parentNode,
+        nodes.set(r.parentNode, {
+          data: {
+            id: r.parentNode,
           image: r.parentImg,
           medium: r.Medium,
+          label: r.parentNode.replace(/\\n/g, '\n'),
           parent: "Group:" + r.Group
         }
       });
@@ -127,7 +137,8 @@ Promise.all([
             id: `e${i}`,
             source: r.parentNode,
             target: r.childNode,
-            label: r.edgeText || ""
+            label: r.edgeText.replace(/\\n/g, '\n') || "",
+            isBidirectional: r.isBidirectional
           }
         });
       }
@@ -229,12 +240,15 @@ function updateBorderColors(enabled) {
 
     if (enabled) {
         cy.nodes().forEach(node => {
-            const color = getBorderColor(node);
 
-            node.style({
-                'border-color': color,
-                'border-width': 3
-            });
+            if (!node.data("id").startsWith("Group:")) {
+              const color = getBorderColor(node);
+
+              node.style({
+                  'border-color': color,
+                  'border-width': 3
+              });
+          }
         });
     } else {
         cy.nodes().style({
@@ -243,24 +257,45 @@ function updateBorderColors(enabled) {
     }
 }
 
+const mediumColors = {
+    Animation: '#4269d0', 
+    Film: '#efb118',
+    Manga: '#ff725c',
+    Novel: '#6cc5b0',
+    Board_game: '#3ca951',
+    Video_game: '#ff8ab7',
+    Live_action_series: '#a463f2',
+    Music_album: '#97bbf5' // #9c6b4e, #9498a0
+};
+
 function getBorderColor(node) {
 
     const type = node.data('medium');
 
-    const colors = {
-        Animation: '#4269d0', 
-        Film: '#efb118',
-        Manga: '#ff725c',
-        Novel: '#6cc5b0',
-        Board_game: '#3ca951',
-        Video_game: '#ff8ab7',
-        Live_action_series: '#a463f2',
-        Music_album: '#97bbf5' // #9c6b4e, #9498a0
-    };
-
-    return colors[type] || '#888888';
+    return mediumColors[type] || '#888888';
 }
 
 borderToggle.addEventListener('change', event => {
     updateBorderColors(event.target.checked);
 });
+
+// Medium legend
+
+const legend = document.getElementById("medium-legend");
+const toggleMediumColors = document.getElementById("toggle-border-colors");
+
+legend.innerHTML = Object.entries(mediumColors)
+  .map(([label, color]) => `
+    <div class="legend-item">
+      <span class="legend-color"
+            style="background-color: ${color}"></span>
+      <span>${label.replaceAll("_", ' ')}</span>
+    </div>
+  `)
+  .join("");
+
+toggleMediumColors.addEventListener("change", () => {
+  legend.style.display = toggleMediumColors.checked ? "block" : "none";
+});
+
+legend.style.display = toggleMediumColors.checked ? "block" : "none";

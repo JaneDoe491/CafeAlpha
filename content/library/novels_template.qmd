@@ -9,6 +9,8 @@ image: "../img/listings_cover_books.jpg"
 
 {{COMPLETION}}
 
+Novellas also qualify!
+
 ::: {.callout-note title="Tip"}
 - Click on a <span class="badge bg-primary rounded-pill text-white">Genre Tag</span> to filter the list
 - Click on a  <span class="badge bg-success rounded-pill text-white">Selected Tag</span> to deactive the filter

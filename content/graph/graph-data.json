@@ -5,15 +5,44 @@
     "childNode":"Outer Wilds",
     "edgeText":"Cozy",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"A Bride for Rip Van Winkle",
+    "parentImg":"filmcover_bride_rip.jpg",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"A Bride for Rip Van Winkle",
+    "parentImg":"filmcover_bride_rip.jpg",
+    "childNode":"Raise the Red Lantern",
+    "edgeText":"Bleak and hopeless",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"A Scene at the Sea",
     "parentImg":"filmcover_scene_sea.jpg",
+    "childNode":"Liz and the Blue Bird",
+    "edgeText":"High school\\nYuri",
+    "Medium":"Film",
+    "Group":"Matters of the Heart",
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Against the Loveless World",
+    "parentImg":"book_against_lovless.jpg",
     "childNode":null,
     "edgeText":null,
-    "Medium":"Film",
-    "Group":null
+    "Medium":"Novel",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Alan Wake 2",
@@ -21,7 +50,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Alien",
@@ -29,7 +59,8 @@
     "childNode":"Blade Runner",
     "edgeText":"Same universe",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":true
   },
   {
     "parentNode":"Alien",
@@ -37,7 +68,8 @@
     "childNode":"Alien: Isolation",
     "edgeText":"Step into Ripley’s shoes",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Alien",
@@ -45,7 +77,8 @@
     "childNode":"SIGNALIS",
     "edgeText":"Lesbians",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Alien",
@@ -53,7 +86,8 @@
     "childNode":"System Shock 2",
     "edgeText":"More drum’n’bass",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Alien",
@@ -61,15 +95,26 @@
     "childNode":"Nemesis",
     "edgeText":"As a board game",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Alien",
+    "parentImg":"filmcover_alien.jpg",
+    "childNode":"Citizen Sleeper",
+    "edgeText":"Working-class heroes\\nCorporation wants you dead",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":true
   },
   {
     "parentNode":"Alien Clay",
     "parentImg":"book_alien_clay.jpg",
     "childNode":"Andor",
-    "edgeText":"More planets, less astrobiology",
+    "edgeText":"More planets\\nLess astrobiology",
     "Medium":"Novel",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Alien: Isolation",
@@ -77,7 +122,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Amanchu!",
@@ -85,7 +131,8 @@
     "childNode":"A Scene at the Sea",
     "edgeText":"Quiet romance",
     "Medium":"Manga",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Amanchu!",
@@ -93,7 +140,8 @@
     "childNode":"Windswept Adan",
     "edgeText":"Become one with the sea",
     "Medium":"Manga",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Andor",
@@ -101,7 +149,8 @@
     "childNode":"Legend of the Galactic Heroes",
     "edgeText":"Grander, less gritty",
     "Medium":"Live_action_series",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Andor",
@@ -109,7 +158,8 @@
     "childNode":"The Dispossessed",
     "edgeText":"More political philosophy",
     "Medium":"Live_action_series",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Andor",
@@ -117,15 +167,26 @@
     "childNode":"Army of Shadows",
     "edgeText":"In real life",
     "Medium":"Live_action_series",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Andor",
     "parentImg":"liveactioncover_andor.jpg",
-    "childNode":"Babel, or The Necessity of Violence",
+    "childNode":"Babel, or\\nThe Necessity of Violence",
     "edgeText":"Dark academia",
     "Medium":"Live_action_series",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Andor",
+    "parentImg":"liveactioncover_andor.jpg",
+    "childNode":"Against the Loveless World",
+    "edgeText":"Palestine",
+    "Medium":"Live_action_series",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Angel’s Egg",
@@ -133,7 +194,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Animation",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Angel’s Egg",
@@ -141,7 +203,8 @@
     "childNode":"The Seventh Seal",
     "edgeText":"During the Black Death",
     "Medium":"Animation",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Angel’s Egg",
@@ -149,15 +212,17 @@
     "childNode":"Under the Skin",
     "edgeText":"Aliens",
     "Medium":"Animation",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Aria",
     "parentImg":"manga_aria.jpg",
     "childNode":"Yokohama Kaidashi Kikou",
-    "edgeText":"Post-apocalyptic",
+    "edgeText":"Gentle post-apocalypse",
     "Medium":"Manga",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Aria",
@@ -165,7 +230,8 @@
     "childNode":"Amanchu!",
     "edgeText":"Same author",
     "Medium":"Manga",
-    "Group":null
+    "Group":null,
+    "isBidirectional":true
   },
   {
     "parentNode":"Army of Shadows",
@@ -173,15 +239,17 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
-    "parentNode":"Babel, or The Necessity of Violence",
+    "parentNode":"Babel, or\\nThe Necessity of Violence",
     "parentImg":"book_babel.jpg",
     "childNode":null,
     "edgeText":null,
     "Medium":"Novel",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Blade Runner",
@@ -189,7 +257,17 @@
     "childNode":"Citizen Sleeper",
     "edgeText":"You’re a refugee",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Blade Runner",
+    "parentImg":"filmcover_bladerunner.jpg",
+    "childNode":"Cyberpunk 2077",
+    "edgeText":"Open world",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Bloodborne",
@@ -197,7 +275,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Bloodborne",
@@ -205,7 +284,26 @@
     "childNode":"Angel’s Egg",
     "edgeText":"Less action, more theology",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Bloom Into You",
+    "parentImg":"manga_yagate_bloom.jpg",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Manga",
+    "Group":"Matters of the Heart",
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Bloom Into You",
+    "parentImg":"manga_yagate_bloom.jpg",
+    "childNode":"Liz and the Blue Bird",
+    "edgeText":"Unrequited",
+    "Medium":"Manga",
+    "Group":"Matters of the Heart",
+    "isBidirectional":false
   },
   {
     "parentNode":"Cascadia",
@@ -213,7 +311,8 @@
     "childNode":"The Wall",
     "edgeText":"Blend this with Jeanne Dielman",
     "Medium":"Board_game",
-    "Group":"Nature Is Beautiful"
+    "Group":"Nature Is Beautiful",
+    "isBidirectional":false
   },
   {
     "parentNode":"Cascadia",
@@ -221,7 +320,8 @@
     "childNode":"Wingspan",
     "edgeText":"I love birds",
     "Medium":"Board_game",
-    "Group":"Nature Is Beautiful"
+    "Group":"Nature Is Beautiful",
+    "isBidirectional":false
   },
   {
     "parentNode":"Cascadia",
@@ -229,7 +329,44 @@
     "childNode":"Harmonies",
     "edgeText":"More stylized art",
     "Medium":"Board_game",
-    "Group":"Nature Is Beautiful"
+    "Group":"Nature Is Beautiful",
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Cascadia",
+    "parentImg":"boardgamecover_cascadia.webp",
+    "childNode":"Mushishi",
+    "edgeText":"Mythological Japan",
+    "Medium":"Board_game",
+    "Group":"Nature Is Beautiful",
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Castaway on the Moon",
+    "parentImg":"filmcover_castaway_moon.jpg",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Film",
+    "Group":"Matters of the Heart",
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Certain Women",
+    "parentImg":"filmcover_certain_women.jpg",
+    "childNode":"Portrait of a Lady on Fire",
+    "edgeText":"In 18th Century France",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Certain Women",
+    "parentImg":"filmcover_certain_women.jpg",
+    "childNode":"A Bride for Rip Van Winkle",
+    "edgeText":"Contemporary Japan\\nCreative filmmaking",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Children of Time",
@@ -237,7 +374,8 @@
     "childNode":"Alien Clay",
     "edgeText":"Same author",
     "Medium":"Novel",
-    "Group":null
+    "Group":null,
+    "isBidirectional":true
   },
   {
     "parentNode":"Citizen Sleeper",
@@ -245,7 +383,8 @@
     "childNode":"Scavengers Reign",
     "edgeText":"Ecological horror",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Citizen Sleeper",
@@ -253,15 +392,17 @@
     "childNode":"SIGNALIS",
     "edgeText":"Psychological horror",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Citizen Sleeper",
     "parentImg":"vgcover_citizensleeper.jpeg",
     "childNode":"Andor",
-    "edgeText":"Organize and fight back",
+    "edgeText":"Organized resistance",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Citizen Sleeper",
@@ -269,15 +410,44 @@
     "childNode":"Cowboy Bebop",
     "edgeText":"As a Space Western",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
-    "parentNode":"Clair Obscur: Expedition 33",
+    "parentNode":"Clair Obscur:\\nExpedition 33",
     "parentImg":"vgcover_clair.jpeg",
     "childNode":null,
     "edgeText":null,
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Cyberpunk 2077",
+    "parentImg":"vgcover_cybrpunk2077.jpg",
+    "childNode":"Cyberpunk: Edgerunners",
+    "edgeText":"Same universe",
+    "Medium":"Video_game",
+    "Group":null,
+    "isBidirectional":true
+  },
+  {
+    "parentNode":"Cyberpunk 2077",
+    "parentImg":"vgcover_cybrpunk2077.jpg",
+    "childNode":"Doom Eternal",
+    "edgeText":"We need bigger guns",
+    "Medium":"Video_game",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Cyberpunk: Edgerunners",
+    "parentImg":"animatedcover_cybrpunk_edgerunners.jpg",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Animation",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Cowboy Bebop",
@@ -285,7 +455,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Dark Souls",
@@ -293,7 +464,8 @@
     "childNode":"Hollow Knight",
     "edgeText":"Kingdom of Bugs",
     "Medium":"Video_game",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Dark Souls",
@@ -301,7 +473,8 @@
     "childNode":"Elden Ring",
     "edgeText":"More epic",
     "Medium":"Video_game",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Dark Souls",
@@ -309,7 +482,8 @@
     "childNode":"Bloodborne",
     "edgeText":"More Gothic and Lovecraftian",
     "Medium":"Video_game",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Dark Souls",
@@ -317,7 +491,8 @@
     "childNode":"Sekiro: Shadows Die Twice",
     "edgeText":"In Feudal Japan",
     "Medium":"Video_game",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Death Stranding",
@@ -325,7 +500,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Video_game",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Doom Eternal",
@@ -333,7 +509,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Elden Ring",
@@ -341,7 +518,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Video_game",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Elden Ring",
@@ -349,7 +527,8 @@
     "childNode":"The Old King’s Crown",
     "edgeText":"As a board game",
     "Medium":"Video_game",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Endeavor: Deep Sea",
@@ -357,7 +536,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Board_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Final Fantasy VII",
@@ -365,7 +545,8 @@
     "childNode":"Andor",
     "edgeText":"In space, more grit",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Final Fantasy VII",
@@ -373,23 +554,26 @@
     "childNode":"One Piece",
     "edgeText":"As a pirate epic",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Final Fantasy VII",
     "parentImg":"vgcover_ffvii.jpg",
-    "childNode":"Clair Obscur: Expedition 33",
+    "childNode":"Clair Obscur:\\nExpedition 33",
     "edgeText":"More French",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Final Fantasy VII",
     "parentImg":"vgcover_ffvii.jpg",
-    "childNode":"She-Ra and the Princesses of Power",
+    "childNode":"She-Ra and the\\nPrincesses of Power",
     "edgeText":"More princesses",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Final Fantasy VII",
@@ -397,7 +581,8 @@
     "childNode":"Perdido Street Station",
     "edgeText":"Weirder",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"First Reformed",
@@ -405,15 +590,17 @@
     "childNode":"Angel’s Egg",
     "edgeText":"More surreal and Gothic",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Ghost in the Shell",
     "parentImg":"filmcover_ghostintheshell.jpg",
-    "childNode":null,
-    "edgeText":null,
+    "childNode":"The Matrix",
+    "edgeText":"Even more action",
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Girls’ Last Tour",
@@ -421,7 +608,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Manga",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Girls’ Last Tour",
@@ -429,7 +617,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Manga",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Haibane Renmei",
@@ -437,7 +626,8 @@
     "childNode":"The Wall",
     "edgeText":"In the alps, lone protagonist",
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Harakiri",
@@ -445,7 +635,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Harmonies",
@@ -453,7 +644,17 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Board_game",
-    "Group":"Nature Is Beautiful"
+    "Group":"Nature Is Beautiful",
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Heart Attack",
+    "parentImg":"filmcover_heartattack.jpg",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Hollow Knight",
@@ -461,7 +662,17 @@
     "childNode":"Rain World",
     "edgeText":"Even less forgiving",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Honour",
+    "parentImg":"book_honour.jpg",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Novel",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"In the Mood for Love",
@@ -469,7 +680,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Film",
-    "Group":null
+    "Group":"Matters of the Heart",
+    "isBidirectional":false
   },
   {
     "parentNode":"Landscape in the Mist",
@@ -477,7 +689,8 @@
     "childNode":"Angel’s Egg",
     "edgeText":"More surreal and Gothic",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Landscape in the Mist",
@@ -485,7 +698,8 @@
     "childNode":"Girls’ Last Tour",
     "edgeText":"Cozy",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Legend of the Galactic Heroes",
@@ -493,15 +707,62 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Linda Linda Linda",
+    "parentImg":"filmcover_linda_linda.jpg",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Linda Linda Linda",
+    "parentImg":"filmcover_linda_linda.jpg",
+    "childNode":"Liz and the Blue Bird",
+    "edgeText":"Wind ensemble",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Linda Linda Linda",
+    "parentImg":"filmcover_linda_linda.jpg",
+    "childNode":"Amanchu!",
+    "edgeText":"Diving club",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Liz and the Blue Bird",
+    "parentImg":"filmcover_liz_blue.jpg",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Animation",
+    "Group":"Matters of the Heart",
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Liz and the Blue Bird",
+    "parentImg":"filmcover_liz_blue.jpg",
+    "childNode":"Linda Linda Linda",
+    "edgeText":"Rock band",
+    "Medium":"Animation",
+    "Group":"Matters of the Heart",
+    "isBidirectional":false
   },
   {
     "parentNode":"Memories of Murder",
     "parentImg":"filmcover_memories_murder.jpg",
-    "childNode":"Twin Peaks",
+    "childNode":"Alan Wake 2",
     "edgeText":"Weirder",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Mulholland Drive",
@@ -509,7 +770,44 @@
     "childNode":"Twin Peaks",
     "edgeText":"Longer",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Mulholland Drive",
+    "parentImg":"filmcover_mulholland.jpg",
+    "childNode":"SIGNALIS",
+    "edgeText":"In the far future",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Mulholland Drive",
+    "parentImg":"filmcover_mulholland.jpg",
+    "childNode":"Portrait of a Lady on Fire",
+    "edgeText":"Historical realism",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Mushishi",
+    "parentImg":"animatedcover_mushishi.jpg",
+    "childNode":"Windswept Adan",
+    "edgeText":"More aquatic",
+    "Medium":"Animation",
+    "Group":"Nature Is Beautiful",
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Mushishi",
+    "parentImg":"animatedcover_mushishi.jpg",
+    "childNode":"Syndromes and a Century",
+    "edgeText":"Contemporary\\nThailand",
+    "Medium":"Animation",
+    "Group":"Nature Is Beautiful",
+    "isBidirectional":false
   },
   {
     "parentNode":"Nausicaä of the Valley of the Wind",
@@ -517,7 +815,26 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Manga",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Nausicaä of the Valley of the Wind",
+    "parentImg":"manga_nausicaä.jpeg",
+    "childNode":"Vinland Saga",
+    "edgeText":"Vikings",
+    "Medium":"Manga",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Nausicaä of the Valley of the Wind",
+    "parentImg":"manga_nausicaä.jpeg",
+    "childNode":"Spirit Island",
+    "edgeText":"Protect nature",
+    "Medium":"Manga",
+    "Group":null,
+    "isBidirectional":true
   },
   {
     "parentNode":"Nemesis",
@@ -525,23 +842,44 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Board_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Normal People",
     "parentImg":"book_normalpeople.jpg",
     "childNode":"A Scene at the Sea",
-    "edgeText":"Surfer bf and fashion icon gf",
+    "edgeText":"Japan\\nSurfer bf and fashion icon gf",
     "Medium":"Novel",
-    "Group":null
+    "Group":"Matters of the Heart",
+    "isBidirectional":false
   },
   {
     "parentNode":"Normal People",
     "parentImg":"book_normalpeople.jpg",
     "childNode":"In the Mood for Love",
-    "edgeText":"In 1960s Hong Kong",
+    "edgeText":"1960s Hong Kong\\nInfidelity",
     "Medium":"Novel",
-    "Group":null
+    "Group":"Matters of the Heart",
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Normal People",
+    "parentImg":"book_normalpeople.jpg",
+    "childNode":"Right Now, Wrong Then",
+    "edgeText":"South Korea\\nTemptation",
+    "Medium":"Novel",
+    "Group":"Matters of the Heart",
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Normal People",
+    "parentImg":"book_normalpeople.jpg",
+    "childNode":"Heart Attack",
+    "edgeText":"Thailand\\nGig economy",
+    "Medium":"Novel",
+    "Group":"Matters of the Heart",
+    "isBidirectional":false
   },
   {
     "parentNode":"One Piece",
@@ -549,7 +887,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Manga",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"One Piece",
@@ -557,7 +896,8 @@
     "childNode":"The Scar",
     "edgeText":"Literary",
     "Medium":"Manga",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Outer Wilds",
@@ -565,7 +905,8 @@
     "childNode":"Scavengers Reign",
     "edgeText":"Ecological horror",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Perdido Street Station",
@@ -573,7 +914,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Novel",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Perdido Street Station",
@@ -581,7 +923,8 @@
     "childNode":"The Scar",
     "edgeText":"With pirates",
     "Medium":"Novel",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Planetes",
@@ -589,7 +932,8 @@
     "childNode":"Citizen Sleeper",
     "edgeText":"As a video game",
     "Medium":"Manga",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Planetes",
@@ -597,7 +941,26 @@
     "childNode":"Rendezvous with Rama",
     "edgeText":"We’ve got visitors",
     "Medium":"Manga",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Portrait of a Lady on Fire",
+    "parentImg":"filmcover_portrait_feu.jpg",
+    "childNode":"Mulholland Drive",
+    "edgeText":"Contemporary surrealism",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Portrait of a Lady on Fire",
+    "parentImg":"filmcover_portrait_feu.jpg",
+    "childNode":"Certain Women",
+    "edgeText":"In contemporary Montana",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Princess Mononoke",
@@ -605,7 +968,8 @@
     "childNode":"Sekiro: Shadows Die Twice",
     "edgeText":"You’re a shinobi",
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Princess Mononoke",
@@ -613,7 +977,8 @@
     "childNode":"Nausicaä of the Valley of the Wind",
     "edgeText":"More epic",
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Pulse",
@@ -621,7 +986,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Pulse",
@@ -629,15 +995,8 @@
     "childNode":"Serial Experiments Lain",
     "edgeText":"From a child’s perspective",
     "Medium":"Film",
-    "Group":null
-  },
-  {
-    "parentNode":"Pulse",
-    "parentImg":"filmcover_pulse.webp",
-    "childNode":"The Matrix",
-    "edgeText":"Less horror, more action",
-    "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Rain World",
@@ -645,7 +1004,26 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Raise the Red Lantern",
+    "parentImg":"filmcover_raise_red.jpg",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Raise the Red Lantern",
+    "parentImg":"filmcover_raise_red.jpg",
+    "childNode":"Honour",
+    "edgeText":"Femicide",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Rendezvous with Rama",
@@ -653,7 +1031,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Novel",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Rendezvous with Rama",
@@ -661,7 +1040,26 @@
     "childNode":"2001: A Space Odyssey",
     "edgeText":"Same author",
     "Medium":"Novel",
-    "Group":null
+    "Group":null,
+    "isBidirectional":true
+  },
+  {
+    "parentNode":"Right Now, Wrong Then",
+    "parentImg":"filmcover_right_wrong.jpg",
+    "childNode":"Castaway on the Moon",
+    "edgeText":"Urban Robinsonade",
+    "Medium":"Film",
+    "Group":"Matters of the Heart",
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Right Now, Wrong Then",
+    "parentImg":"filmcover_right_wrong.jpg",
+    "childNode":"Sunrise: A Song of Two Humans",
+    "edgeText":"Silent melodrama",
+    "Medium":"Film",
+    "Group":"Matters of the Heart",
+    "isBidirectional":false
   },
   {
     "parentNode":"S.T.A.L.K.E.R.",
@@ -669,7 +1067,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Video_game",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Scavengers Reign",
@@ -677,7 +1076,8 @@
     "childNode":"Rain World",
     "edgeText":"Full Xenofiction",
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Scavengers Reign",
@@ -685,7 +1085,8 @@
     "childNode":"Alien Clay",
     "edgeText":"Prison escape",
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Scavengers Reign",
@@ -693,7 +1094,8 @@
     "childNode":"Children of Time",
     "edgeText":"Needs more spiders",
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Scavengers Reign",
@@ -701,7 +1103,8 @@
     "childNode":"Subnautica",
     "edgeText":"Underwater",
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Sekiro: Shadows Die Twice",
@@ -709,15 +1112,26 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Sekiro: Shadows Die Twice",
     "parentImg":"vgcover_sekiro.jpg",
     "childNode":"The Sword of Kaigen",
-    "edgeText":"Add family drama",
+    "edgeText":"More family drama",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Sekiro: Shadows Die Twice",
+    "parentImg":"vgcover_sekiro.jpg",
+    "childNode":"Princess Mononoke",
+    "edgeText":"Girl raised by wolves",
+    "Medium":"Video_game",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Serial Experiments Lain",
@@ -725,7 +1139,17 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Serial Experiments Lain",
+    "parentImg":"animatedcover_lain.jpg",
+    "childNode":"Ghost in the Shell",
+    "edgeText":"More action",
+    "Medium":"Animation",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"SETI: Search for Extraterrestrial Intelligence",
@@ -733,7 +1157,8 @@
     "childNode":"Rendezvous with Rama",
     "edgeText":"They are coming",
     "Medium":"Board_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Seven Samurai",
@@ -741,7 +1166,8 @@
     "childNode":"Sekiro: Shadows Die Twice",
     "edgeText":"More dark fantasy",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Seven Samurai",
@@ -749,7 +1175,8 @@
     "childNode":"The Sword of Kaigen",
     "edgeText":"More fantasy",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Seven Samurai",
@@ -757,23 +1184,26 @@
     "childNode":"Harakiri",
     "edgeText":"I need more",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
-    "parentNode":"She-Ra and the Princesses of Power",
+    "parentNode":"She-Ra and the\\nPrincesses of Power",
     "parentImg":"animatedcover_shera.jpg",
     "childNode":null,
     "edgeText":null,
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
-    "parentNode":"She-Ra and the Princesses of Power",
+    "parentNode":"She-Ra and the\\nPrincesses of Power",
     "parentImg":"animatedcover_shera.jpg",
     "childNode":"The Rose of Versailles",
     "edgeText":"On the eve of the French revolution",
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"SIGNALIS",
@@ -781,7 +1211,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"SIGNALIS",
@@ -789,7 +1220,8 @@
     "childNode":"Under the Skin",
     "edgeText":"You’re alone in the universe",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Silent Hill 2",
@@ -797,7 +1229,8 @@
     "childNode":"Silent Hill f",
     "edgeText":"In 1960s Japan",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Silent Hill 2",
@@ -805,7 +1238,8 @@
     "childNode":"SIGNALIS",
     "edgeText":"In space",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Silent Hill f",
@@ -813,7 +1247,53 @@
     "childNode":"Pulse",
     "edgeText":"In the digital age",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Silent Hill f",
+    "parentImg":"vgcover_silenthillf.jpg",
+    "childNode":"Raise the Red Lantern",
+    "edgeText":"In 1920s China",
+    "Medium":"Video_game",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Spirited Away",
+    "parentImg":"filmcover_spiritedaway.jpg",
+    "childNode":"Spirit Island",
+    "edgeText":"I like spirits",
+    "Medium":"Animation",
+    "Group":null,
+    "isBidirectional":true
+  },
+  {
+    "parentNode":"Spirited Away",
+    "parentImg":"filmcover_spiritedaway.jpg",
+    "childNode":"Nausicaä of the Valley of the Wind",
+    "edgeText":"Same author",
+    "Medium":"Animation",
+    "Group":null,
+    "isBidirectional":true
+  },
+  {
+    "parentNode":"Spirited Away",
+    "parentImg":"filmcover_spiritedaway.jpg",
+    "childNode":"Undertale",
+    "edgeText":"Postmodern",
+    "Medium":"Animation",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Spirit Island",
+    "parentImg":"boardgamecover_spiritisland.jpg",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Board_game",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Stalker",
@@ -821,15 +1301,17 @@
     "childNode":"Angel’s Egg",
     "edgeText":"As an anime",
     "Medium":"Film",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Stalker",
     "parentImg":"filmcover_stalker.jpg",
     "childNode":"Death Stranding",
-    "edgeText":"You’re a delivery worker with a baby",
+    "edgeText":"You’re a delivery\\nworker with a baby",
     "Medium":"Film",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Stalker",
@@ -837,7 +1319,8 @@
     "childNode":"S.T.A.L.K.E.R.",
     "edgeText":"As a video game",
     "Medium":"Film",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Subnautica",
@@ -845,7 +1328,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Subnautica",
@@ -853,7 +1337,8 @@
     "childNode":"Endeavor: Deep Sea",
     "edgeText":"Less horror, more science",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Subnautica",
@@ -861,7 +1346,26 @@
     "childNode":"Outer Wilds",
     "edgeText":"Stuck in a cosmic time loop",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Sunrise: A Song of Two Humans",
+    "parentImg":"filmcover_sunrise_song.jpg",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Syndromes and a Century",
+    "parentImg":"filmcover_syndromes_century.jpg",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"System Shock 2",
@@ -869,7 +1373,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"System Shock 2",
@@ -877,7 +1382,8 @@
     "childNode":"Doom Eternal",
     "edgeText":"We need bigger guns",
     "Medium":"Video_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Taste of Cherry",
@@ -885,7 +1391,8 @@
     "childNode":"Under the Skin",
     "edgeText":"Protagonist is an alien",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"The Dispossessed",
@@ -893,7 +1400,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Novel",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"The Dispossessed",
@@ -901,7 +1409,8 @@
     "childNode":"The Left Hand of Darkness",
     "edgeText":"Same universe, androgynous",
     "Medium":"Novel",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"The Left Hand of Darkness",
@@ -909,7 +1418,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Novel",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"The Matrix",
@@ -917,7 +1427,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"The Matrix",
@@ -925,7 +1436,8 @@
     "childNode":"Ghost in the Shell",
     "edgeText":"More contemplative",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"The Old King’s Crown",
@@ -933,7 +1445,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Board_game",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"The Rose of Versailles",
@@ -941,7 +1454,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Animation",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"The Scar",
@@ -949,7 +1463,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Novel",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"The Seventh Seal",
@@ -957,7 +1472,17 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"The Seventh Seal",
+    "parentImg":"filmcover_seventh_seal.jpg",
+    "childNode":"Dark Souls",
+    "edgeText":"Dark fantasy",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"The Sword of Kaigen",
@@ -965,7 +1490,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Novel",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"The Wall",
@@ -973,7 +1499,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Novel",
-    "Group":null
+    "Group":"Nature Is Beautiful",
+    "isBidirectional":false
   },
   {
     "parentNode":"The Wall",
@@ -981,7 +1508,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Novel",
-    "Group":null
+    "Group":"Nature Is Beautiful",
+    "isBidirectional":false
   },
   {
     "parentNode":"Twin Peaks",
@@ -989,7 +1517,8 @@
     "childNode":"Silent Hill 2",
     "edgeText":"More fog",
     "Medium":"Live_action_series",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Twin Peaks",
@@ -997,7 +1526,8 @@
     "childNode":"Alan Wake 2",
     "edgeText":"More Sam Lake",
     "Medium":"Live_action_series",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Twin Peaks",
@@ -1005,7 +1535,8 @@
     "childNode":"Silent Hill f",
     "edgeText":"More fog (in Japan)",
     "Medium":"Live_action_series",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Under the Skin",
@@ -1013,7 +1544,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Under the Skin",
@@ -1021,7 +1553,44 @@
     "childNode":"Mulholland Drive",
     "edgeText":"In Los Angeles",
     "Medium":"Film",
-    "Group":null
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Under the Skin",
+    "parentImg":"filmcover_under_skin.jpg",
+    "childNode":"Taste of Cherry",
+    "edgeText":"Protagonist is Iranian man",
+    "Medium":"Film",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Undertale",
+    "parentImg":"vgcover_undertale.png",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Video_game",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Vinland Saga",
+    "parentImg":"manga_vinland.jpeg",
+    "childNode":null,
+    "edgeText":null,
+    "Medium":"Manga",
+    "Group":null,
+    "isBidirectional":false
+  },
+  {
+    "parentNode":"Vinland Saga",
+    "parentImg":"manga_vinland.jpeg",
+    "childNode":"Nausicaä of the Valley of the Wind",
+    "edgeText":"Ecological fantasy",
+    "Medium":"Manga",
+    "Group":null,
+    "isBidirectional":false
   },
   {
     "parentNode":"Windswept Adan",
@@ -1029,7 +1598,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Music_album",
-    "Group":"Nature Is Beautiful"
+    "Group":"Nature Is Beautiful",
+    "isBidirectional":false
   },
   {
     "parentNode":"Wingspan",
@@ -1037,7 +1607,8 @@
     "childNode":null,
     "edgeText":null,
     "Medium":"Board_game",
-    "Group":"Nature Is Beautiful"
+    "Group":"Nature Is Beautiful",
+    "isBidirectional":false
   },
   {
     "parentNode":"Yokohama Kaidashi Kikou",
@@ -1045,7 +1616,8 @@
     "childNode":"Girls’ Last Tour",
     "edgeText":"Snowy",
     "Medium":"Manga",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   },
   {
     "parentNode":"Yokohama Kaidashi Kikou",
@@ -1053,6 +1625,7 @@
     "childNode":"Haibane Renmei",
     "edgeText":"Afterlife",
     "Medium":"Manga",
-    "Group":null
+    "Group":"Post-Apocalyptic Pilgrimage",
+    "isBidirectional":false
   }
 ]

@@ -74,3 +74,22 @@
     display: block;
 }
 
+.medium-legend {
+  margin: 6px 0 10px 24px;
+  font-size: 12px;
+}
+
+.legend-item {
+  display: flex;
+  align-items: center;
+  gap: 8px;
+  margin: 3px 0;
+}
+
+.legend-color {
+  width: 14px;
+  height: 14px;
+  border: 1px solid #888;
+  border-radius: 3px;
+  flex-shrink: 0;
+}

@@ -32,6 +32,7 @@ resources:
             <input type="checkbox" id="toggle-border-colors">
             Color medium
         </label>
+        <div id="medium-legend" class="medium-legend"></div>
     </aside>
 
 </div>
